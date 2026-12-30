@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ninja Saga — Offline Private Server</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="/icon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <style>
+    @font-face {
+      font-family: 'Teko';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url('/portal/fonts/teko-latin.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Open Sans';
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: swap;
+      src: url('/portal/fonts/open-sans-latin.woff2') format('woff2');
+    }
+
+    :root {
+      --bg-deep: #160a04;
+      --bg-panel: #221007;
+      --bg-card: #2a1409;
+      --bg-nav: #1b0c05;
+      --border-dim: #4a2612;
+      --border-gold: #c98218;
+      --accent: #ff9914;
+      --accent-bright: #ffb830;
+      --text-main: #f5e6cc;
+      --text-dim: #c9ae8b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Open Sans', 'Segoe UI', sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(120, 48, 12, 0.25), transparent 55%),
+        var(--bg-deep);
+      color: var(--text-main);
+      min-height: 100vh;
+    }
+
+    .ns-wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      background: var(--bg-panel);
+      min-height: 100vh;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.85);
+      border-left: 1px solid #3c1e0e;
+      border-right: 1px solid #3c1e0e;
+    }
+
+    /* TOP OFFICIAL BANNER */
+    .ns-banner {
+      width: 100%;
+      display: block;
+      background: #120703;
+      border-bottom: 2px solid #4d2610;
+    }
+    .ns-banner img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* SERVER TIME BAR (EXACT NS CC STYLE) */
+    .ns-timebar {
+      background: #150904;
+      border-bottom: 1px solid #3c1e0e;
+      padding: 7px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: #d8c0a0;
+    }
+    .ns-time-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .ns-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #36d96a;
+      box-shadow: 0 0 8px #36d96a;
+      display: inline-block;
+    }
+    .ns-time-val { color: #fff; font-family: Consolas, monospace; font-size: 13px; }
+    .ns-sep { color: #6b3d20; }
+    .ns-domain-badge {
+      background: #2b1408;
+      border: 1px solid #6b3b18;
+      color: #ffbe48;
+      padding: 2px 10px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    /* MAIN NAVIGATION BAR (EXACT NS CC DARK ESPRESSO STYLE) */
+    .ns-navbar {
+      background: var(--bg-nav);
+      border-bottom: 1px solid #3f200f;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 22px;
+    }
+    .ns-navbar a {
+      color: #f3e2c8;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      transition: color 0.15s, background 0.15s;
+    }
+    .ns-navbar a:hover, .ns-navbar a.active {
+      color: var(--accent-bright);
+      background: rgba(255, 153, 20, 0.12);
+    }
+    .ns-navbar a.admin-link {
+      color: #ffb830;
+      border: 1px solid rgba(255, 184, 48, 0.35);
+    }
+
+    /* MAIN CONTENT */
+    .ns-body {
+      padding: 24px 22px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    /* WELCOME CARD (EXACT MATCH TO SCREENSHOT #2) */
+    .ns-welcome-card {
+      background: linear-gradient(180deg, #271308 0%, #1d0e06 100%);
+      border: 1.5px solid var(--border-dim);
+      border-radius: 14px;
+      padding: 28px 26px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    .ns-welcome-head {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 170, 60, 0.14);
+      margin-bottom: 18px;
+    }
+    .ns-welcome-head img {
+      height: 58px;
+      object-fit: contain;
+      filter: drop-shadow(0 3px 8px rgba(0,0,0,0.7));
+    }
+    .ns-welcome-head h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #f5a623;
+      line-height: 1.25;
+    }
+    .ns-welcome-text {
+      max-width: 760px;
+      margin: 0 auto 22px;
+      font-size: 15px;
+      line-height: 1.72;
+      color: #e6d2b5;
+      text-align: center;
+    }
+    .ns-welcome-text p + p { margin-top: 12px; }
+    .ns-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .ns-btn-orange {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(180deg, #ffa71c 0%, #e67e00 100%);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.8px;
+      padding: 13px 34px;
+      border: none;
+      border-radius: 9px;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(255, 145, 0, 0.35);
+      transition: transform 0.12s ease, filter 0.12s ease;
+    }
+    .ns-btn-orange:hover { filter: brightness(1.1); transform: translateY(-1px); }
+    .ns-btn-dark {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #33190b;
+      color: #ffcf70;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 12px 22px;
+      border: 1.5px solid #6b3a18;
+      border-radius: 9px;
+      text-decoration: none;
+      transition: filter 0.12s ease;
+    }
+    .ns-btn-dark:hover { filter: brightness(1.15); }
+
+    /* FLASH SWF URL HELPER BOX */
+    .ns-flash-box {
+      margin-top: 18px;
+      background: #140904;
+      border: 1.5px solid #5c3114;
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: none;
+    }
+    .ns-flash-box.open { display: block; }
+    .ns-flash-box h4 {
+      color: #ffbe48;
+      font-size: 13.5px;
+      margin-bottom: 8px;
+    }
+    .ns-url-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .ns-url-input {
+      flex: 1;
+      min-width: 240px;
+      background: #0d0502;
+      color: #7ef2a6;
+      border: 1px solid #4d2812;
+      border-radius: 7px;
+      padding: 9px 11px;
+      font-family: Consolas, monospace;
+      font-size: 12px;
+    }
+    .ns-flash-note {
+      font-size: 12px;
+      color: var(--text-dim);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    /* LIVE DB STATS */
+    .ns-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 10px;
+    }
+    .ns-stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: 10px;
+      padding: 11px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .ns-stat-card .lbl { font-size: 12px; color: var(--text-dim); font-weight: 700; }
+    .ns-stat-card .val { font-family: 'Teko', sans-serif; font-size: 30px; line-height: 1; color: var(--accent-bright); }
+
+    /* SECTION HEADING */
+    .ns-sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .ns-sec-head h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #f5a623;
+    }
+
+    /* CHARACTER ROSTER */
+    .ns-char-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .ns-char-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-dim);
+      border-radius: 11px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.15s;
+    }
+    .ns-char-card:hover { border-color: var(--accent); }
+    .ns-char-top { display: flex; align-items: center; gap: 11px; }
+    .ns-char-top img.ava {
+      width: 48px; height: 48px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--accent);
+    }
+    .ns-char-name {
+      font-size: 17px; font-weight: 800; color: #fff;
+      display: flex; align-items: center; gap: 5px;
+    }
+    .ns-char-name img { width: 17px; height: 17px; }
+    .ns-char-rank { font-size: 11.5px; color: var(--text-dim); font-weight: 700; }
+    .ns-char-curr {
+      display: flex; gap: 12px;
+      background: #170a04;
+      border-radius: 7px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .ns-char-curr span { display: inline-flex; align-items: center; gap: 5px; }
+    .ns-char-curr img { width: 16px; height: 16px; }
+    .ns-char-tags { display: flex; flex-wrap: wrap; gap: 5px; font-size: 11px; color: #e2c9a6; }
+    .ns-tag { background: #1c0d05; border: 1px solid #4a2612; border-radius: 6px; padding: 2px 7px; }
+
+    /* FEATURE CARDS */
+    .ns-feat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .ns-feat-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-dim);
+      border-radius: 11px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .ns-feat-head { display: flex; align-items: center; gap: 10px; }
+    .ns-feat-head img { width: 38px; height: 38px; object-fit: contain; }
+    .ns-feat-head h3 { font-size: 15px; font-weight: 800; color: #ffbe48; }
+    .ns-feat-card p { font-size: 12.5px; line-height: 1.55; color: var(--text-dim); }
+    .ns-feat-card a { margin-top: auto; font-size: 12px; font-weight: 800; color: #ff9914; text-decoration: none; }
+    .ns-feat-card a:hover { text-decoration: underline; }
+
+    .ns-footer {
+      text-align: center;
+      padding: 18px;
+      font-size: 12px;
+      color: #8c6d4f;
+      border-top: 1px solid #381b0c;
+    }
+  </style>
+</head>
+<body>
+  <div class="ns-wrap">
+    <!-- OFFICIAL BANNER -->
+    <header class="ns-banner">
+      <img src="/portal/images/banner.webp" alt="Ninja Saga — Got The Skills To Be The Ultimate Ninja?" />
+    </header>
+
+    <!-- LIVE SERVER TIME BAR -->
+    <div class="ns-timebar">
+      <div class="ns-time-left">
+        <span class="ns-dot"></span>
+        <span>SERVER TIME</span>
+        <span id="srvClock" class="ns-time-val">--:--:-- WIB</span>
+        <span class="ns-sep">|</span>
+        <span id="srvDate" class="ns-time-val">--- --, ----</span>
+      </div>
+      <span class="ns-domain-badge">ninjasaga.offline • ONLINE</span>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="ns-navbar">
+      <a href="/" class="active">Play</a>
+      <a href="#roster">Karakter</a>
+      <a href="#features">Event &amp; Fitur</a>
+      <a href="/admin/editor.html">Game DB Editor Pro</a>
+      <a href="/admin" class="admin-link">Admin Panel</a>
+    </nav>
+
+    <main class="ns-body">
+      <!-- WELCOME BACK CARD -->
+      <section class="ns-welcome-card">
+        <div class="ns-welcome-head">
+          <img src="/portal/images/ns_panel_logo.png" alt="Ninja Saga Logo" />
+          <h1>Welcome Back to the Shinobi World!</h1>
+        </div>
+
+        <div class="ns-welcome-text">
+          <p>
+            Relive the golden era of Ninja Saga—where every mission, every jutsu, and every duel counts.
+            Step back into the village, choose your elements, and train your way from a rookie Genin to a legendary Kage.
+          </p>
+          <p>
+            Master forbidden techniques, conquer the Chunin and Jounin exams, hunt down fierce bosses,
+            and explore exclusive <strong>Shinobi Warfare</strong>, <strong>Ninja Sage</strong>, and <strong>NS CC</strong> content offline.
+            Your headband is waiting—step into the arena and forge your legend!
+          </p>
+        </div>
+
+        <div class="ns-cta-row">
+          <button type="button" id="btnPlayNow" class="ns-btn-orange">PLAY NOW!</button>
+          <a href="/admin" class="ns-btn-dark">⚙️ Admin Panel</a>
+          <a href="/admin/editor.html" class="ns-btn-dark">🛠️ Game DB Editor Pro</a>
+        </div>
+
+        <!-- FLASH PLAYER SWF URL BOX -->
+        <div id="flashBox" class="ns-flash-box">
+          <h4>🎮 Lokasi SWF untuk Adobe Flash Player 32 (File → Open → Location):</h4>
+          <div class="ns-url-row">
+            <input type="text" id="swfUrlInput" class="ns-url-input" readonly
+              value="https://cdn.ninjasaga.offline/ninja_saga.swf?fb_uid=1%26fb_name=Player%26time=0&fb_name=Player&nocache=3" />
+            <button type="button" id="btnCopySwf" class="ns-btn-orange" style="padding:9px 16px;font-size:13px;">📋 Copy URL</button>
+          </div>
+          <div class="ns-flash-note">
+            • <strong>Cara paling praktis:</strong> Klik <strong>▶ LAUNCH FLASH</strong> di Ninja Saga Control Center (otomatis membuka URL di atas).<br/>
+            • <strong>Cara manual di Adobe Flash Player 32:</strong> Klik <code>File → Open</code> lalu tempel URL di atas (pastikan Caddy &amp; Node.js aktif).
+          </div>
+        </div>
+      </section>
+
+      <!-- LIVE DB STATS -->
+      <section>
+        <div id="liveStats" class="ns-stats-grid"></div>
+      </section>
+
+      <!-- CHARACTER ROSTER -->
+      <section id="roster">
+        <div class="ns-sec-head">
+          <h2>🥷 Karakter Ninja Aktif</h2>
+          <a href="/admin" class="ns-btn-dark" style="padding:7px 14px;font-size:12.5px;">+ Kelola di Admin Panel</a>
+        </div>
+        <div id="charRoster" class="ns-char-grid"></div>
+      </section>
+
+      <!-- FEATURES & CONTENT -->
+      <section id="features">
+        <div class="ns-sec-head">
+          <h2>🎁 Konten &amp; Studio Server</h2>
+        </div>
+        <div class="ns-feat-grid">
+          <div class="ns-feat-card">
+            <div class="ns-feat-head">
+              <img src="/portal/images/christmaspackage.png" alt="SW" />
+              <h3>Shinobi Warfare + NS CC</h3>
+            </div>
+            <p>81 Weapons, 90 Back Items, 28 Body Sets, 34 Hairs eksklusif <strong>[SW]</strong> &amp; 11 Event Panel Christmas/Thanksgiving resmi.</p>
+            <a href="/admin/editor.html">Lihat di DB Editor →</a>
+          </div>
+          <div class="ns-feat-card">
+            <div class="ns-feat-head">
+              <img src="/portal/images/heart-of-kari.svg" alt="Boss" />
+              <h3>Eudemon Boss Arena</h3>
+            </div>
+            <p>Lawan seluruh boss legendaris secara offline dengan XP Multiplier &amp; level cap hingga Lv.500.</p>
+            <a href="/admin">Atur Boss &amp; XP →</a>
+          </div>
+          <div class="ns-feat-card">
+            <div class="ns-feat-head">
+              <img src="/portal/images/tokens.svg" alt="Editor" />
+              <h3>Game DB Editor Pro</h3>
+            </div>
+            <p>Edit senjata, jutsu, pet skills, talent Lv.1–10 &amp; boss lengkap dengan Kamus Efek Ninja Saga.</p>
+            <a href="/admin/editor.html">Buka DB Editor Pro →</a>
+          </div>
+          <div class="ns-feat-card">
+            <div class="ns-feat-head">
+              <img src="/portal/images/emblem.png" alt="Studio" />
+              <h3>Tooltip, Map &amp; Music Studio</h3>
+            </div>
+            <p>Kustomisasi ukuran &amp; font tooltip in-game, ganti Map Desa, BGM, serta Hourly Reward kapan saja.</p>
+            <a href="/admin">Buka World Studio →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ns-footer">
+      © 2026 Ninja Saga Offline Private Server • ninjasaga.offline
+    </footer>
+  </div>
+
+  <script>
+    // Live Server Time Clock
+    function tickClock() {
+      const now = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+      document.getElementById('srvClock').textContent = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())} WIB`;
+      document.getElementById('srvDate').textContent = `${months[now.getMonth()]} ${pad(now.getDate())}, ${now.getFullYear()}`;
+    }
+    tickClock();
+    setInterval(tickClock, 1000);
+
+    // Play Now toggle Flash URL box
+    document.getElementById('btnPlayNow').onclick = () => {
+      const box = document.getElementById('flashBox');
+      box.classList.toggle('open');
+      if (box.classList.contains('open')) box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+    document.getElementById('btnCopySwf').onclick = async () => {
+      const inp = document.getElementById('swfUrlInput');
+      inp.select();
+      try { await navigator.clipboard.writeText(inp.value); } catch (_) { document.execCommand('copy'); }
+      const btn = document.getElementById('btnCopySwf');
+      btn.textContent = '✅ Tersalin!';
+      setTimeout(() => btn.textContent = '📋 Copy URL', 2000);
+    };
+
+    // Load Live DB Stats & Characters
+    (async () => {
+      const RANKS = { 1:'Genin', 2:'Chunin', 3:'Tensai Chunin', 4:'Jounin', 5:'Tensai Jounin', 6:'Special Jounin', 7:'Tensai Special Jounin', 8:'Ninja Tutor', 9:'Senior Tutor', 10:'Sage' };
+      try {
+        const [stRes, tbRes] = await Promise.all([
+          fetch('/api/admin/state').then(r => r.json()),
+          fetch('/api/editor/tables').then(r => r.json()),
+        ]);
+
+        if (tbRes && Array.isArray(tbRes.tables)) {
+          const pick = ['WEAPON', 'SKILL', 'BACK_ITEM', 'ENEMY', 'PET', 'BODY_SET_BOY', 'HAIR'];
+          const names = { WEAPON:'⚔️ Weapons', SKILL:'🔥 Jutsu', BACK_ITEM:'🪽 Back Items', ENEMY:'👹 Bosses', PET:'🦊 Pets', BODY_SET_BOY:'🥋 Clothes', HAIR:'💇 Hairs' };
+          const map = Object.fromEntries(tbRes.tables.map(t => [t.name, t.count]));
+          document.getElementById('liveStats').innerHTML = pick.map(k => `
+            <div class="ns-stat-card">
+              <span class="lbl">${names[k] || k}</span>
+              <span class="val">${(map[k] || 0).toLocaleString('id-ID')}</span>
+            </div>
+          `).join('');
+        }
+
+        const chars = (stRes && stRes.characters) || {};
+        document.getElementById('charRoster').innerHTML = Object.entries(chars).map(([id, c]) => `
+          <div class="ns-char-card">
+            <div class="ns-char-top">
+              <img class="ava" src="/portal/images/profile.jpg" alt="${c.name || id}" />
+              <div>
+                <div class="ns-char-name">
+                  ${c.name || ('Ninja #' + id)}
+                  <img src="/portal/images/emblem.png" title="Emblem" />
+                </div>
+                <div class="ns-char-rank">Lv.${c.level || 1} • ${RANKS[c.rank] || 'Ninja'}</div>
+              </div>
+            </div>
+            <div class="ns-char-curr">
+              <span><img src="/portal/images/gold.png" /> ${Number(c.gold || 0).toLocaleString('id-ID')}</span>
+              <span><img src="/portal/images/token.png" /> ${Number(c.token || 0).toLocaleString('id-ID')}</span>
+            </div>
+            <div class="ns-char-tags">
+              <span class="ns-tag">⚔️ ${(c.weapons || []).length} Wpn</span>
+              <span class="ns-tag">🪽 ${(c.backitems || []).length} Back</span>
+              <span class="ns-tag">🥋 ${(c.bodysets || []).length} Set</span>
+              <span class="ns-tag">🔥 ${(c.skills || []).length} Jutsu</span>
+            </div>
+            <a href="/admin" class="ns-btn-dark" style="padding:6px 10px;font-size:12px;">⚙️ Edit Karakter</a>
+          </div>
+        `).join('');
+      } catch (e) { console.error(e); }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1411 @@
+{
+  "villageMap": "map_1.swf",
+  "xpMultiplier": 1,
+  "music": {
+    "MainMusic": "original",
+    "BattleBGM": "original",
+    "TutorialBGM": "original",
+    "expiredMainMusic": "original",
+    "okami_1_56": "original",
+    "OpenScroll": "original"
+  },
+  "events": {
+    "genzuStoryStatus": 4,
+    "unlockAllEvents": true,
+    "customEventPanel": "Popup_christmas_2015_mini_game.swf"
+  },
+  "bossRewards": {
+    "base": [
+      "xp_50000",
+      "gold_100000"
+    ],
+    "items": [
+      "item_600",
+      "item_604",
+      "item_605",
+      "item_606"
+    ]
+  },
+  "eudemonRooms": [
+    {
+      "name": "Minotaur (Co-op Raid)",
+      "boss": [
+        "enemy501"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 600000,
+      "gold": 300000,
+      "rewards": [
+        "wpn_1813",
+        "back_1058",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Cerberus (Co-op Raid)",
+      "boss": [
+        "enemy533"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 750000,
+      "gold": 350000,
+      "rewards": [
+        "wpn_1812",
+        "back_1057",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Griffin (Co-op Raid)",
+      "boss": [
+        "enemy546"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 900000,
+      "gold": 400000,
+      "rewards": [
+        "wpn_1811",
+        "set_2970",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Wanyudo (Co-op Raid)",
+      "boss": [
+        "enemy561"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1100000,
+      "gold": 450000,
+      "rewards": [
+        "wpn_1810",
+        "back_1056",
+        "skill_845"
+      ]
+    },
+    {
+      "name": "Gashadokuro (Co-op Raid)",
+      "boss": [
+        "enemy570"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1500000,
+      "gold": 500000,
+      "rewards": [
+        "wpn_1596",
+        "back_688",
+        "set_2969"
+      ]
+    },
+    {
+      "name": "Infernal Chimera",
+      "boss": [
+        "enemy470"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 500000,
+      "gold": 250000,
+      "rewards": [
+        "wpn_1596",
+        "back_688",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Ancient Wyvern",
+      "boss": [
+        "enemy471"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 690000,
+      "gold": 300000,
+      "rewards": [
+        "wpn_1590",
+        "back_685",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Battle Angel",
+      "boss": [
+        "enemy469"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 880000,
+      "gold": 340000,
+      "rewards": [
+        "wpn_1585",
+        "back_680",
+        "skill_958"
+      ]
+    },
+    {
+      "name": "Ghost Soldier",
+      "boss": [
+        "enemy468"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1070000,
+      "gold": 390000,
+      "rewards": [
+        "wpn_1580",
+        "back_675",
+        "skill_943"
+      ]
+    },
+    {
+      "name": "Oceans Queen",
+      "boss": [
+        "enemy467"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1260000,
+      "gold": 430000,
+      "rewards": [
+        "wpn_1575",
+        "back_670",
+        "skill_951"
+      ]
+    },
+    {
+      "name": "Odin (Father Day Boss)",
+      "boss": [
+        "enemy400"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1450000,
+      "gold": 480000,
+      "rewards": [
+        "wpn_1596",
+        "skill_966",
+        "set_2424"
+      ]
+    },
+    {
+      "name": "Frigga (Norse Goddess)",
+      "boss": [
+        "enemy399"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1640000,
+      "gold": 520000,
+      "rewards": [
+        "wpn_1585",
+        "back_680",
+        "skill_958"
+      ]
+    },
+    {
+      "name": "Mammoth King",
+      "boss": [
+        "enemy466"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 1830000,
+      "gold": 570000,
+      "rewards": [
+        "wpn_1520",
+        "back_620",
+        "pet_65"
+      ]
+    },
+    {
+      "name": "Thunder Eagle",
+      "boss": [
+        "enemy465"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 2020000,
+      "gold": 610000,
+      "rewards": [
+        "wpn_1510",
+        "back_610",
+        "pet_68"
+      ]
+    },
+    {
+      "name": "Kabutomushi Musha",
+      "boss": [
+        "enemy462"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 2210000,
+      "gold": 660000,
+      "rewards": [
+        "wpn_1498",
+        "set_2248",
+        "back_557"
+      ]
+    },
+    {
+      "name": "Hell Horse",
+      "boss": [
+        "enemy461"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 2400000,
+      "gold": 700000,
+      "rewards": [
+        "wpn_1480",
+        "back_580",
+        "pet_71"
+      ]
+    },
+    {
+      "name": "Kamaitachi",
+      "boss": [
+        "enemy460"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 2590000,
+      "gold": 750000,
+      "rewards": [
+        "wpn_1460",
+        "back_560",
+        "pet_73"
+      ]
+    },
+    {
+      "name": "Kinkaku & Ginkaku",
+      "boss": [
+        "enemy463",
+        "enemy464"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 2780000,
+      "gold": 790000,
+      "rewards": [
+        "wpn_1498",
+        "back_557",
+        "skill_91"
+      ]
+    },
+    {
+      "name": "Evil Clown & Snow Blue Dragon",
+      "boss": [
+        "enemy338",
+        "enemy339"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 2970000,
+      "gold": 840000,
+      "rewards": [
+        "wpn_1498",
+        "back_540",
+        "skill_672"
+      ]
+    },
+    {
+      "name": "Earth & Thunder Triple Dragon",
+      "boss": [
+        "enemy340",
+        "enemy341"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 3160000,
+      "gold": 880000,
+      "rewards": [
+        "wpn_1343",
+        "back_520",
+        "pet_74"
+      ]
+    },
+    {
+      "name": "Inferno Chains Dragon",
+      "boss": [
+        "enemy342"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 3350000,
+      "gold": 930000,
+      "rewards": [
+        "wpn_1530",
+        "back_620",
+        "pet_86"
+      ]
+    },
+    {
+      "name": "Six Paths: Deva & Rage Asura",
+      "boss": [
+        "enemy362",
+        "enemy358"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 3540000,
+      "gold": 970000,
+      "rewards": [
+        "wpn_1550",
+        "back_680",
+        "skill_943"
+      ]
+    },
+    {
+      "name": "Six Paths: Mantra & Hell",
+      "boss": [
+        "enemy363",
+        "enemy361"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 3730000,
+      "gold": 1020000,
+      "rewards": [
+        "wpn_1540",
+        "back_640",
+        "skill_951"
+      ]
+    },
+    {
+      "name": "Six Paths: Human & Preta",
+      "boss": [
+        "enemy360",
+        "enemy359"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 3920000,
+      "gold": 1060000,
+      "rewards": [
+        "wpn_1520",
+        "back_610",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Sacred Kirin & Dark Kirin",
+      "boss": [
+        "enemy518",
+        "enemy519"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 4110000,
+      "gold": 1110000,
+      "rewards": [
+        "wpn_1565",
+        "back_660",
+        "pet_131"
+      ]
+    },
+    {
+      "name": "Azure Dragon & Vermilion Bird",
+      "boss": [
+        "enemy514",
+        "enemy515"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 4300000,
+      "gold": 1150000,
+      "rewards": [
+        "wpn_1510",
+        "back_620",
+        "skill_829"
+      ]
+    },
+    {
+      "name": "White Tiger & Black Turtle",
+      "boss": [
+        "enemy516",
+        "enemy517"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 4490000,
+      "gold": 1200000,
+      "rewards": [
+        "wpn_1520",
+        "back_630",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Phantom Dragon & Bird",
+      "boss": [
+        "enemy526",
+        "enemy527"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 4680000,
+      "gold": 1240000,
+      "rewards": [
+        "wpn_1570",
+        "back_665",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Phantom Tiger & Turtle",
+      "boss": [
+        "enemy528",
+        "enemy529"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 4870000,
+      "gold": 1290000,
+      "rewards": [
+        "wpn_1575",
+        "back_670",
+        "skill_958"
+      ]
+    },
+    {
+      "name": "Phantom of Kirin",
+      "boss": [
+        "enemy530"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 5060000,
+      "gold": 1330000,
+      "rewards": [
+        "wpn_1580",
+        "back_675",
+        "pet_141"
+      ]
+    },
+    {
+      "name": "Ebisu & Daikokuten",
+      "boss": [
+        "enemy403",
+        "enemy407"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 5250000,
+      "gold": 1380000,
+      "rewards": [
+        "wpn_1540",
+        "back_640",
+        "skill_91"
+      ]
+    },
+    {
+      "name": "Fukurokuju & Jurojin",
+      "boss": [
+        "enemy411",
+        "enemy415"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 5440000,
+      "gold": 1420000,
+      "rewards": [
+        "wpn_1550",
+        "back_680",
+        "skill_672"
+      ]
+    },
+    {
+      "name": "Hotei & Bishamonten",
+      "boss": [
+        "enemy419",
+        "enemy423"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 5630000,
+      "gold": 1470000,
+      "rewards": [
+        "wpn_1565",
+        "back_660",
+        "skill_943"
+      ]
+    },
+    {
+      "name": "Benzaiten",
+      "boss": [
+        "enemy427"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 5820000,
+      "gold": 1510000,
+      "rewards": [
+        "wpn_1570",
+        "back_665",
+        "skill_951"
+      ]
+    },
+    {
+      "name": "Ancient Demons: Taowu & Taotie",
+      "boss": [
+        "enemy432",
+        "enemy436"
+      ],
+      "rank": 4,
+      "time": 99,
+      "xp": 6010000,
+      "gold": 1560000,
+      "rewards": [
+        "wpn_1585",
+        "back_680",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Kaguya & Genjiro",
+      "boss": [
+        "enemy441",
+        "enemy442"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 6200000,
+      "gold": 1600000,
+      "rewards": [
+        "wpn_1498",
+        "set_2248",
+        "back_557"
+      ]
+    },
+    {
+      "name": "Kenta & Kumataro",
+      "boss": [
+        "enemy440",
+        "enemy443"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 6390000,
+      "gold": 1650000,
+      "rewards": [
+        "wpn_1480",
+        "back_580",
+        "skill_91"
+      ]
+    },
+    {
+      "name": "Ayako & Rebel Ninja Captain",
+      "boss": [
+        "enemy444",
+        "enemy459"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 6580000,
+      "gold": 1690000,
+      "rewards": [
+        "wpn_1510",
+        "back_610",
+        "skill_672"
+      ]
+    },
+    {
+      "name": "Vengeful Jin & Samurai Mochi",
+      "boss": [
+        "enemy387",
+        "enemy388"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 6770000,
+      "gold": 1740000,
+      "rewards": [
+        "wpn_1520",
+        "back_620",
+        "skill_829"
+      ]
+    },
+    {
+      "name": "Ravan & Batarizord",
+      "boss": [
+        "enemy373",
+        "enemy372"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 6960000,
+      "gold": 1780000,
+      "rewards": [
+        "wpn_1530",
+        "back_630",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Dracula & Witch",
+      "boss": [
+        "enemy475",
+        "enemy476"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 7150000,
+      "gold": 1830000,
+      "rewards": [
+        "wpn_1460",
+        "back_560",
+        "pet_68"
+      ]
+    },
+    {
+      "name": "Mr. Pumpkin & Monster Pumpkin",
+      "boss": [
+        "enemy474",
+        "enemy478"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 7340000,
+      "gold": 1870000,
+      "rewards": [
+        "wpn_1498",
+        "back_540",
+        "pet_71"
+      ]
+    },
+    {
+      "name": "Frost Giant & Snow Monster",
+      "boss": [
+        "enemy497",
+        "enemy500"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 7530000,
+      "gold": 1920000,
+      "rewards": [
+        "wpn_1540",
+        "back_640",
+        "pet_73"
+      ]
+    },
+    {
+      "name": "Devil Queen & Chocolate Demon",
+      "boss": [
+        "enemy503",
+        "enemy392"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 7720000,
+      "gold": 1960000,
+      "rewards": [
+        "wpn_1550",
+        "back_680",
+        "pet_74"
+      ]
+    },
+    {
+      "name": "Blossom Spirit & Holy Unicorn",
+      "boss": [
+        "enemy531",
+        "enemy365"
+      ],
+      "rank": 3,
+      "time": 99,
+      "xp": 7910000,
+      "gold": 2010000,
+      "rewards": [
+        "wpn_1590",
+        "back_685",
+        "pet_146"
+      ]
+    },
+    {
+      "name": "Kojima (Form 1 & 2)",
+      "boss": [
+        "enemy286",
+        "enemy287"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 850000,
+      "gold": 400000,
+      "rewards": [
+        "wpn_1813",
+        "back_1058",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Kojima Ultimate",
+      "boss": [
+        "enemy539"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1200000,
+      "gold": 500000,
+      "rewards": [
+        "wpn_1812",
+        "set_2970",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Soul General Mutoh (Exam)",
+      "boss": [
+        "enemy155"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 700000,
+      "gold": 350000,
+      "rewards": [
+        "wpn_1596",
+        "back_688",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Tootetsu Guardian (SJ Exam)",
+      "boss": [
+        "enemy268"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 900000,
+      "gold": 420000,
+      "rewards": [
+        "wpn_1811",
+        "back_1057",
+        "skill_845"
+      ]
+    },
+    {
+      "name": "Gedou Snake & Evil Toad",
+      "boss": [
+        "enemy288",
+        "enemy263"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 950000,
+      "gold": 450000,
+      "rewards": [
+        "wpn_1810",
+        "set_2969",
+        "skill_722"
+      ]
+    },
+    {
+      "name": "Animal & Asura Realm (Tutor)",
+      "boss": [
+        "enemy356",
+        "enemy357"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1100000,
+      "gold": 480000,
+      "rewards": [
+        "wpn_1590",
+        "back_685",
+        "skill_723"
+      ]
+    },
+    {
+      "name": "Flame Snake (Fire)",
+      "boss": [
+        "enemy352"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 800000,
+      "gold": 360000,
+      "rewards": [
+        "wpn_1498",
+        "back_1056",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Wind Lady (Wind)",
+      "boss": [
+        "enemy355"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 800000,
+      "gold": 360000,
+      "rewards": [
+        "wpn_1343",
+        "back_1055",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Thunder Bird (Lightning)",
+      "boss": [
+        "enemy353"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 800000,
+      "gold": 360000,
+      "rewards": [
+        "wpn_1802",
+        "back_1047",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Rock Giants (Earth)",
+      "boss": [
+        "enemy351"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 800000,
+      "gold": 360000,
+      "rewards": [
+        "set_2968",
+        "back_833",
+        "skill_845"
+      ]
+    },
+    {
+      "name": "Abyss Conger (Water)",
+      "boss": [
+        "enemy354"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 800000,
+      "gold": 360000,
+      "rewards": [
+        "set_2966",
+        "back_680",
+        "skill_722"
+      ]
+    },
+    {
+      "name": "Legend & Flamy Phoenix",
+      "boss": [
+        "enemy312",
+        "enemy313"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1050000,
+      "gold": 460000,
+      "rewards": [
+        "wpn_1813",
+        "back_1058",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Golden Phoenix & Red Griffin",
+      "boss": [
+        "enemy314",
+        "enemy310"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1100000,
+      "gold": 480000,
+      "rewards": [
+        "wpn_1812",
+        "back_1057",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Origami Dragon & Red Kraken",
+      "boss": [
+        "enemy291",
+        "enemy316"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 950000,
+      "gold": 420000,
+      "rewards": [
+        "wpn_1811",
+        "set_2970",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Dragon Soldier & Phoenix Mage",
+      "boss": [
+        "enemy520",
+        "enemy521"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1000000,
+      "gold": 450000,
+      "rewards": [
+        "wpn_1810",
+        "back_1056",
+        "skill_845"
+      ]
+    },
+    {
+      "name": "Crimson Demon & Ancient Frost",
+      "boss": [
+        "enemy336",
+        "enemy320"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1150000,
+      "gold": 490000,
+      "rewards": [
+        "wpn_1596",
+        "back_688",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Ice Giant & Ice Titan",
+      "boss": [
+        "enemy327",
+        "enemy328"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1050000,
+      "gold": 460000,
+      "rewards": [
+        "wpn_1590",
+        "back_685",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Shadow Cerberus & Centipede",
+      "boss": [
+        "enemy346",
+        "enemy348"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1100000,
+      "gold": 470000,
+      "rewards": [
+        "wpn_1498",
+        "back_680",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Rage Bull & Golden Crab",
+      "boss": [
+        "enemy349",
+        "enemy350"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 950000,
+      "gold": 430000,
+      "rewards": [
+        "wpn_1343",
+        "back_557",
+        "skill_845"
+      ]
+    },
+    {
+      "name": "White Puppet & Purple Bird",
+      "boss": [
+        "enemy345",
+        "enemy347"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 900000,
+      "gold": 410000,
+      "rewards": [
+        "set_2956",
+        "back_1055",
+        "skill_722"
+      ]
+    },
+    {
+      "name": "Aka Tengu & Ao Tengu",
+      "boss": [
+        "enemy89",
+        "enemy90"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 850000,
+      "gold": 380000,
+      "rewards": [
+        "wpn_1802",
+        "back_1047",
+        "skill_723"
+      ]
+    },
+    {
+      "name": "Tengu Goblin & Rainbow Turkey",
+      "boss": [
+        "enemy571",
+        "enemy477"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1200000,
+      "gold": 520000,
+      "rewards": [
+        "wpn_1813",
+        "back_1058",
+        "skill_966"
+      ]
+    },
+    {
+      "name": "Mech & Spooky Tricerzord",
+      "boss": [
+        "enemy368",
+        "enemy375"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 1000000,
+      "gold": 440000,
+      "rewards": [
+        "wpn_1812",
+        "set_2969",
+        "skill_987"
+      ]
+    },
+    {
+      "name": "Shadowfang & Fire Origami Fox",
+      "boss": [
+        "enemy330",
+        "enemy343"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 950000,
+      "gold": 420000,
+      "rewards": [
+        "wpn_1811",
+        "back_1057",
+        "skill_909"
+      ]
+    },
+    {
+      "name": "Ape King & Moai Giant",
+      "boss": [
+        "enemy106",
+        "enemy398"
+      ],
+      "rank": 5,
+      "time": 99,
+      "xp": 900000,
+      "gold": 400000,
+      "rewards": [
+        "wpn_1810",
+        "back_1056",
+        "skill_845"
+      ]
+    }
+  ],
+  "huntingZones": {
+    "zone0": [
+      [
+        "enemy470"
+      ],
+      [
+        "enemy471"
+      ],
+      [
+        "enemy400"
+      ],
+      [
+        "enemy432"
+      ]
+    ],
+    "zone1": [
+      "enemy465"
+    ],
+    "zone2": [
+      "enemy466"
+    ],
+    "zone3": [
+      "enemy467"
+    ],
+    "zone4": [
+      "enemy468"
+    ],
+    "zone5": [
+      "enemy469"
+    ]
+  },
+  "dailyLogin": {
+    "desc1": "Ninja Saga Offline - Mega Daily Rewards!",
+    "desc2": "Klaim Token, Gold, Senjata Langka & Kinjutsu setiap hari!",
+    "desc3": "Edit hadiah kapan saja lewat Web Admin Panel.",
+    "days": [
+      "token_500",
+      "gold_250000",
+      "wpn1498_1",
+      "item600_10",
+      "token_750",
+      "back557_1",
+      "skill91_1",
+      "gold_500000",
+      "item604_10",
+      "token_1000",
+      "wpn1530_1",
+      "set2248_1",
+      "item605_10",
+      "skill672_1",
+      "token_1500",
+      "back620_1",
+      "gold_1000000",
+      "wpn1550_1",
+      "item606_10",
+      "token_2000",
+      "skill829_1",
+      "back680_1",
+      "wpn1575_1",
+      "gold_2000000",
+      "token_2500",
+      "skill909_1",
+      "back680_1",
+      "wpn1590_1",
+      "skill966_1",
+      "token_5000",
+      "wpn1596_1"
+    ]
+  },
+  "scratchCard": {
+    "remainTime": 99,
+    "bonusDiscount": true,
+    "pool": [
+      {
+        "type": "TOKEN",
+        "amount": 500,
+        "weight": 16,
+        "label": "500 Tokens"
+      },
+      {
+        "type": "TOKEN",
+        "amount": 1500,
+        "weight": 10,
+        "label": "1,500 Tokens"
+      },
+      {
+        "type": "TOKEN",
+        "amount": 5000,
+        "weight": 5,
+        "label": "JACKPOT 5,000 Tokens"
+      },
+      {
+        "type": "GOLD",
+        "amount": 250000,
+        "weight": 14,
+        "label": "250,000 Gold"
+      },
+      {
+        "type": "GOLD",
+        "amount": 1000000,
+        "weight": 8,
+        "label": "1,000,000 Gold"
+      },
+      {
+        "type": "XP",
+        "amount": 100000,
+        "weight": 8,
+        "label": "100,000 XP"
+      },
+      {
+        "type": "WEAPON",
+        "amount": "wpn1596",
+        "weight": 6,
+        "label": "Six-Element Gauntlet (wpn1596)"
+      },
+      {
+        "type": "WEAPON",
+        "amount": "wpn1590",
+        "weight": 7,
+        "label": "Legendary Weapon (wpn1590)"
+      },
+      {
+        "type": "WEAPON",
+        "amount": "wpn1575",
+        "weight": 7,
+        "label": "Epic Weapon (wpn1575)"
+      },
+      {
+        "type": "BACK",
+        "amount": "back688",
+        "weight": 6,
+        "label": "Legendary Backitem (back688)"
+      },
+      {
+        "type": "BACK",
+        "amount": "back680",
+        "weight": 7,
+        "label": "Epic Backitem (back680)"
+      },
+      {
+        "type": "SKILL",
+        "amount": "skill987",
+        "weight": 6,
+        "label": "Requiem of Cerberus (skill987)"
+      },
+      {
+        "type": "SKILL",
+        "amount": "skill966",
+        "weight": 6,
+        "label": "Kinjutsu: Shattered Fate (skill966)"
+      },
+      {
+        "type": "SKILL",
+        "amount": "skill909",
+        "weight": 6,
+        "label": "Kinjutsu: Gashadokuro (skill909)"
+      },
+      {
+        "type": "CLOTH",
+        "amount": "set2424",
+        "weight": 6,
+        "label": "Legendary Ninja Set (set2424)"
+      },
+      {
+        "type": "PET",
+        "amount": "pet65",
+        "weight": 5,
+        "label": "Kyubi Tailed Beast (pet65)"
+      },
+      {
+        "type": "ITEM",
+        "amount": "item600",
+        "weight": 8,
+        "label": "Rare Material (item600)"
+      }
+    ]
+  },
+  "friendshipShop": {
+    "kunai": 9999,
+    "rewards": [
+      {
+        "rewardId": "token",
+        "type": "token",
+        "amount": 1000,
+        "price": 1,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "gold",
+        "type": "gold",
+        "amount": 500000,
+        "price": 1,
+        "priority": 2,
+        "active": 1
+      },
+      {
+        "rewardId": "wpn1596",
+        "type": "weapon",
+        "amount": 1,
+        "price": 5,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "wpn1590",
+        "type": "weapon",
+        "amount": 1,
+        "price": 3,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "back688",
+        "type": "back",
+        "amount": 1,
+        "price": 5,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "back680",
+        "type": "back",
+        "amount": 1,
+        "price": 3,
+        "priority": 2,
+        "active": 1
+      },
+      {
+        "rewardId": "set2424",
+        "type": "cloth",
+        "amount": 1,
+        "price": 4,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "skill987",
+        "type": "skill",
+        "amount": 1,
+        "price": 5,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "skill966",
+        "type": "skill",
+        "amount": 1,
+        "price": 5,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "skill909",
+        "type": "skill",
+        "amount": 1,
+        "price": 4,
+        "priority": 2,
+        "active": 1
+      },
+      {
+        "rewardId": "pet65",
+        "type": "pet",
+        "amount": 1,
+        "price": 5,
+        "priority": 3,
+        "active": 1
+      },
+      {
+        "rewardId": "pet68",
+        "type": "pet",
+        "amount": 1,
+        "price": 4,
+        "priority": 2,
+        "active": 1
+      }
+    ]
+  },
+  "shopSettings": {
+    "defaultPrestige": 999999,
+    "defaultPvpCurrency": 999999,
+    "freeClanShop": false,
+    "freePvpShop": false
+  },
+  "sidebar": {
+    "showLeft": true,
+    "showRight": true
+  }
+}

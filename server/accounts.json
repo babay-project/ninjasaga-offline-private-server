@@ -1,0 +1,312 @@
+[
+  {
+    "id": 1,
+    "username": "aizakme",
+    "display_name": "Aizakme (Admin Utama)",
+    "code": "100202",
+    "role": "admin",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 2,
+    "username": "jounin_jg",
+    "display_name": "Jounin Gakure Alpha",
+    "code": "204819",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9001",
+      "9002",
+      "9003",
+      "9004"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 3,
+    "username": "zheninjas_zn",
+    "display_name": "Zheninjas Elite",
+    "code": "319472",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9005",
+      "9006",
+      "9007",
+      "9008"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 4,
+    "username": "shadow_snc",
+    "display_name": "Shad0w Ninja Core",
+    "code": "482910",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9009",
+      "9010",
+      "9011",
+      "9012"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 5,
+    "username": "nbtf_elite",
+    "display_name": "NBTF Vanguard",
+    "code": "537184",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9013",
+      "9014",
+      "9015",
+      "9016"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 6,
+    "username": "mahogakure",
+    "display_name": "Mahogakure Legends",
+    "code": "614925",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9017",
+      "9018",
+      "9019",
+      "9020"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 7,
+    "username": "emblem_ee",
+    "display_name": "Emblem Elite Squad",
+    "code": "728361",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9021",
+      "9022",
+      "9023",
+      "9024"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 8,
+    "username": "nsic_indo",
+    "display_name": "NS Indonesia Core",
+    "code": "845290",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9025",
+      "9026",
+      "9027",
+      "9028"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 9,
+    "username": "kamikaze_pk",
+    "display_name": "Pasukan Kamikaze",
+    "code": "916403",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9029",
+      "9030",
+      "9031",
+      "9032"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 10,
+    "username": "soul_legends",
+    "display_name": "Soul Of Legends",
+    "code": "158734",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9033",
+      "9034",
+      "9035",
+      "9036"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 11,
+    "username": "invicta_fam",
+    "display_name": "Invicta Family",
+    "code": "269481",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9037",
+      "9038",
+      "9039"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 12,
+    "username": "sgb_squad1",
+    "display_name": "SGB Clan Divisi 1",
+    "code": "374912",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9040",
+      "9041",
+      "9042"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 13,
+    "username": "sgb_squad2",
+    "display_name": "SGB Clan Divisi 2",
+    "code": "485023",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9043",
+      "9044",
+      "9045"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 14,
+    "username": "jg_legends",
+    "display_name": "Jounin Gakure Beta",
+    "code": "596134",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9046",
+      "9047",
+      "9048"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 15,
+    "username": "snc_phantom",
+    "display_name": "SNC Phantom Force",
+    "code": "607245",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9049",
+      "9050",
+      "9051"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 16,
+    "username": "mhg_shinobi",
+    "display_name": "MHG Shinobi ID",
+    "code": "718356",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9052",
+      "9053",
+      "9054"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 17,
+    "username": "ee_kage",
+    "display_name": "Emblem Kage Force",
+    "code": "829467",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9055",
+      "9056",
+      "9057"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 18,
+    "username": "nsic_garuda",
+    "display_name": "NSIC Garuda Strike",
+    "code": "930578",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9058",
+      "9059",
+      "9060"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 19,
+    "username": "pk_susanoo",
+    "display_name": "Kamikaze Susanoo",
+    "code": "142689",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9061",
+      "9062",
+      "9063"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  },
+  {
+    "id": 20,
+    "username": "inv_dragneel",
+    "display_name": "Invicta BloodMoon",
+    "code": "253790",
+    "role": "player",
+    "emblem": true,
+    "max_slots": 6,
+    "character_ids": [
+      "9064",
+      "9065",
+      "9066"
+    ],
+    "created_at": "2026-12-30 15:32:26 WIB"
+  }
+]

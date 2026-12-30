@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ninja Saga — Classic Admin Panel</title>
+  <link rel="icon" type="image/png" href="/icon.png" />
+  <link rel="stylesheet" href="/admin/style.css" />
+  <!-- Ruffle WebAssembly Flash Player for live SWF previews -->
+  <script src="https://unpkg.com/@ruffle-rs/ruffle" defer></script>
+</head>
+<body>
+  <div class="ns-shell">
+    <!-- OFFICIAL NINJA SAGA CC BANNER -->
+    <div class="ns-cc-banner">
+      <img src="/portal/images/banner.webp" alt="Ninja Saga Banner" />
+    </div>
+    <!-- TOP HEADER BAR (Classic Ninja Saga HUD) -->
+    <header class="ns-topbar">
+      <div class="ns-brand">
+        <div class="ns-logo-badge">忍</div>
+        <div>
+          <h1 class="ns-title">Ninja Saga <span>Admin Panel</span></h1>
+          <div class="ns-subtitle">Offline Private Server • Database &amp; SWF Studio</div>
+        </div>
+      </div>
+
+      <div class="ns-char-picker">
+        <label for="charSelect">Karakter:</label>
+        <select id="charSelect" class="ns-select"></select>
+        <button id="btnNewChar" class="ns-btn ns-btn-green" title="Buat karakter baru">+ Baru</button>
+        <button id="btnDupChar" class="ns-btn ns-btn-blue" title="Duplikat karakter aktif">Duplikat</button>
+        <button id="btnDelChar" class="ns-btn ns-btn-red" title="Hapus karakter aktif">Hapus</button>
+      </div>
+
+      <div class="ns-hud-currencies">
+        <div class="ns-coin"><span class="coin-icon coin-g">G</span><span id="hudGold">0</span></div>
+        <div class="ns-coin"><span class="coin-icon coin-t">T</span><span id="hudToken">0</span></div>
+        <div class="ns-coin"><span class="coin-icon coin-m">M</span><span id="hudMcoin">0</span></div>
+      </div>
+
+      <div class="ns-top-actions">
+        <a href="/" class="ns-btn ns-btn-wood" style="text-decoration:none;">🏯 Web Portal</a>
+        <a href="/admin/editor.html" class="ns-btn ns-btn-blue" style="text-decoration:none;">⚙️ Game DB Editor</a>
+        <button id="btnSaveAll" class="ns-btn ns-btn-gold">💾 Save Karakter</button>
+        <button id="btnReload" class="ns-btn ns-btn-wood">↻ Load Ulang</button>
+      </div>
+    </header>
+
+    <!-- MAIN PARCHMENT FRAME -->
+    <main class="ns-frame">
+      <span class="rivet tl"></span><span class="rivet tr"></span>
+      <span class="rivet bl"></span><span class="rivet br"></span>
+
+      <!-- TAB BAR -->
+      <nav class="ns-tabs" id="mainTabs">
+        <button class="ns-tab active" data-tab="profile">👤 Profile &amp; Attr</button>
+        <button class="ns-tab" data-tab="gear">⚔️ Gear &amp; SWF</button>
+        <button class="ns-tab" data-tab="jutsu">🔥 Jutsu</button>
+        <button class="ns-tab" data-tab="talent">👁️ Talent</button>
+        <button class="ns-tab" data-tab="senjutsu">🐍 Senjutsu</button>
+        <button class="ns-tab" data-tab="pets">🦊 Pets</button>
+        <button class="ns-tab" data-tab="friends">🤝 Friends (10)</button>
+        <button class="ns-tab" data-tab="clans">⛩️ Clan Manager</button>
+        <button class="ns-tab" data-tab="accounts">🔐 Accounts (20)</button>
+        <button class="ns-tab" data-tab="world">🏯 World, Boss &amp; Music</button>
+        <button class="ns-tab" data-tab="rewards">🎁 Rewards &amp; Shops</button>
+        <button class="ns-tab" data-tab="database">🗄️ Database JSON</button>
+      </nav>
+
+      <!-- ================= TAB 1: PROFILE & ATTRIBUTES ================= -->
+      <section class="ns-panel active" id="tab-profile">
+        <div class="profile-grid">
+          <!-- Left: Identity, Bars, Stats, Currency -->
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>Identitas &amp; Status</span>
+              <span class="ns-id-pill">ID <strong id="profId">-</strong></span>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label>Nama Karakter</label>
+                <input type="text" id="pName" class="ns-input" />
+              </div>
+              <div class="field">
+                <label>Gender</label>
+                <select id="pGender" class="ns-select">
+                  <option value="0">Pria (0)</option>
+                  <option value="1">Wanita (1)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-3">
+              <div class="field">
+                <label>Level</label>
+                <input type="number" id="pLevel" class="ns-input" min="1" max="500" />
+              </div>
+              <div class="field">
+                <label>Rank</label>
+                <input type="number" id="pRank" class="ns-input" min="1" max="10" />
+              </div>
+              <div class="field">
+                <label>Skin Color</label>
+                <input type="number" id="pSkin" class="ns-input" min="1" max="30" />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label>Hair SWF (mis. 17_0)</label>
+                <input type="text" id="pHair" class="ns-input" />
+              </div>
+              <div class="field">
+                <label>Face SWF (01_0 / 01_1)</label>
+                <input type="text" id="pFace" class="ns-input" />
+              </div>
+            </div>
+
+            <!-- Classic HP / CP / XP Bars -->
+            <div class="bars-box">
+              <div class="bar-row">
+                <span class="bar-label hp">❤ HP</span>
+                <div class="bar-track"><div class="bar-fill hp-fill" style="width:100%"></div><input type="number" id="pHp" class="bar-input" /></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label cp">🌀 CP</span>
+                <div class="bar-track"><div class="bar-fill cp-fill" style="width:100%"></div><input type="number" id="pCp" class="bar-input" /></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label xp">⭐ XP</span>
+                <div class="bar-track"><div class="bar-fill xp-fill" style="width:100%"></div><input type="number" id="pXp" class="bar-input" /></div>
+              </div>
+            </div>
+
+            <div class="ns-subheader">Mata Uang &amp; Shop Points</div>
+            <div class="form-row-2">
+              <div class="field"><label>Gold</label><input type="number" id="pGold" class="ns-input" /></div>
+              <div class="field"><label>Token</label><input type="number" id="pToken" class="ns-input" /></div>
+              <div class="field"><label>Crystal</label><input type="number" id="pCrystal" class="ns-input" /></div>
+              <div class="field"><label>M-Coin</label><input type="number" id="pMcoin" class="ns-input" /></div>
+              <div class="field"><label>Clan Prestige</label><input type="number" id="pPrestige" class="ns-input" /></div>
+              <div class="field"><label>PvP Point</label><input type="number" id="pPvpCurrency" class="ns-input" /></div>
+            </div>
+
+            <div class="ns-subheader">Statistik Dasar</div>
+            <div class="form-row-3">
+              <div class="field"><label>STR</label><input type="number" id="pStr" class="ns-input" /></div>
+              <div class="field"><label>AGI</label><input type="number" id="pAgi" class="ns-input" /></div>
+              <div class="field"><label>STA</label><input type="number" id="pSta" class="ns-input" /></div>
+              <div class="field"><label>Chakra</label><input type="number" id="pChakra" class="ns-input" /></div>
+              <div class="field"><label>Intel</label><input type="number" id="pIntel" class="ns-input" /></div>
+              <div class="field"><label>AP Left</label><input type="number" id="pAp" class="ns-input" /></div>
+            </div>
+
+            <div class="btn-group mt-8">
+              <button id="btnPresetMax" class="ns-btn ns-btn-gold">⚡ Max Lv80 &amp; Full Duit</button>
+              <button id="btnPresetStats" class="ns-btn ns-btn-green">💪 Max Semua Stat (80)</button>
+            </div>
+          </div>
+
+          <!-- Center: Live Equipped Character SWF Showcase -->
+          <div class="ns-card showcase-card">
+            <div class="ns-card-header">
+              <span>Tampilan SWF Karakter</span>
+              <div class="showcase-modes">
+                <button class="ns-mini-btn active" data-stage="full">🧍 Full Karakter</button>
+                <button class="ns-mini-btn" data-stage="grid">Semua Set</button>
+                <button class="ns-mini-btn" data-stage="bodySet">Baju</button>
+                <button class="ns-mini-btn" data-stage="weapon">Senjata</button>
+                <button class="ns-mini-btn" data-stage="backItem">Back</button>
+                <button class="ns-mini-btn" data-stage="hair">Rambut</button>
+                <button class="ns-mini-btn" data-stage="pet">Pet</button>
+              </div>
+            </div>
+
+            <div class="panzoom-bar">
+              <span>🖱️ Drag geser •</span>
+              <button class="ns-mini-btn" onclick="zoomStage('profileSwfStage', 0.2)">＋ Zoom</button>
+              <button class="ns-mini-btn" onclick="zoomStage('profileSwfStage', -0.2)">－ Zoom</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('profileSwfStage', 0, -25)">▲</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('profileSwfStage', 0, 25)">▼</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('profileSwfStage', -25, 0)">◀</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('profileSwfStage', 25, 0)">▶</button>
+              <button class="ns-mini-btn" onclick="resetStage('profileSwfStage')">↺ Reset</button>
+            </div>
+            <div id="profileSwfStage" class="swf-stage-box panzoom-stage"></div>
+
+            <div class="equipped-summary">
+              <div class="eq-pill"><span>Baju:</span> <strong id="eqSetLabel">-</strong></div>
+              <div class="eq-pill"><span>Senjata:</span> <strong id="eqWpnLabel">-</strong></div>
+              <div class="eq-pill"><span>Back:</span> <strong id="eqBackLabel">-</strong></div>
+              <div class="eq-pill"><span>Accessory:</span> <strong id="eqAcsyLabel">-</strong></div>
+              <div class="eq-pill"><span>Pet Aktif:</span> <strong id="eqPetLabel">-</strong></div>
+            </div>
+          </div>
+
+          <!-- Right: 3-Slot Active Elements Switcher + Quick Summary -->
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>Slot 3 Elemen Aktif</span>
+              <span class="ns-id-pill"><strong id="elActiveCount">0</strong> / 3 Aktif</span>
+            </div>
+            <div class="el-slot-preview" id="elSlotPreview"></div>
+            <div class="form-row-3 mt-6" style="gap:6px;margin-bottom:8px;">
+              <div class="field">
+                <label>Urutan Slot 1</label>
+                <select id="elOrder1" class="ns-select el-order-sel">
+                  <option value="wind">🌪️ Angin</option>
+                  <option value="fire">🔥 Api</option>
+                  <option value="earth">🪨 Tanah</option>
+                  <option value="lightning">⚡ Petir</option>
+                  <option value="water">💧 Air</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Urutan Slot 2</label>
+                <select id="elOrder2" class="ns-select el-order-sel">
+                  <option value="fire">🔥 Api</option>
+                  <option value="wind">🌪️ Angin</option>
+                  <option value="earth">🪨 Tanah</option>
+                  <option value="lightning">⚡ Petir</option>
+                  <option value="water">💧 Air</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Urutan Slot 3</label>
+                <select id="elOrder3" class="ns-select el-order-sel">
+                  <option value="earth">🪨 Tanah</option>
+                  <option value="wind">🌪️ Angin</option>
+                  <option value="fire">🔥 Api</option>
+                  <option value="lightning">⚡ Petir</option>
+                  <option value="water">💧 Air</option>
+                </select>
+              </div>
+            </div>
+            <div class="el-hint">Pilih <strong>Urutan Slot 1–3</strong> di atas (yang tampil di Profil & Menu Jutsu in-game) atau klik <strong>ON/OFF</strong> di bawah.</div>
+            <div class="elements-list">
+              <div class="el-row el-fire">
+                <span class="el-icon">🔥</span>
+                <span class="el-name">Fire (Api)</span>
+                <button type="button" class="ns-mini-btn el-toggle-btn" data-el="elFire">OFF</button>
+                <input type="number" id="elFire" class="ns-input el-input" min="0" max="999" />
+              </div>
+              <div class="el-row el-wind">
+                <span class="el-icon">🌪️</span>
+                <span class="el-name">Wind (Angin)</span>
+                <button type="button" class="ns-mini-btn el-toggle-btn" data-el="elWind">OFF</button>
+                <input type="number" id="elWind" class="ns-input el-input" min="0" max="999" />
+              </div>
+              <div class="el-row el-thunder">
+                <span class="el-icon">⚡</span>
+                <span class="el-name">Thunder (Petir)</span>
+                <button type="button" class="ns-mini-btn el-toggle-btn" data-el="elLightning">OFF</button>
+                <input type="number" id="elLightning" class="ns-input el-input" min="0" max="999" />
+              </div>
+              <div class="el-row el-water">
+                <span class="el-icon">💧</span>
+                <span class="el-name">Water (Air)</span>
+                <button type="button" class="ns-mini-btn el-toggle-btn" data-el="elWater">OFF</button>
+                <input type="number" id="elWater" class="ns-input el-input" min="0" max="999" />
+              </div>
+              <div class="el-row el-earth">
+                <span class="el-icon">🪨</span>
+                <span class="el-name">Earth (Tanah)</span>
+                <button type="button" class="ns-mini-btn el-toggle-btn" data-el="elEarth">OFF</button>
+                <input type="number" id="elEarth" class="ns-input el-input" min="0" max="999" />
+              </div>
+            </div>
+
+            <div class="btn-group mt-8">
+              <button id="btnElFireWindEarth" class="ns-btn ns-btn-wood">🔥 Api+Angin+Tanah</button>
+              <button id="btnElWaterThunderWind" class="ns-btn ns-btn-blue">⚡ Petir+Air+Angin</button>
+            </div>
+
+            <div class="ns-subheader mt-12">Ringkasan Koleksi</div>
+            <div class="stats-pills" id="collectionSummary"></div>
+
+            <div class="ns-subheader mt-12">Equip Cepat (Manual ID)</div>
+            <div class="form-row-2">
+              <div class="field"><label>Weapon (mis. wpn1596)</label><input type="text" id="eqWpnInput" class="ns-input" /></div>
+              <div class="field"><label>Body Set (mis. set2424)</label><input type="text" id="eqSetInput" class="ns-input" /></div>
+              <div class="field"><label>Back (mis. back688)</label><input type="text" id="eqBackInput" class="ns-input" /></div>
+              <div class="field"><label>Accessory (mis. acsy37)</label><input type="text" id="eqAcsyInput" class="ns-input" /></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 2: GEAR & SWF ================= -->
+      <section class="ns-panel" id="tab-gear">
+        <div class="split-layout">
+          <div class="ns-card list-pane">
+            <div class="ns-card-header">
+              <div class="subtabs" id="gearSubtabs">
+                <button class="ns-subtab active" data-cat="weapons">⚔️ Weapons</button>
+                <button class="ns-subtab" data-cat="bodysets">🥋 Clothes / Set</button>
+                <button class="ns-subtab" data-cat="backitems">🪽 Back Items</button>
+                <button class="ns-subtab" data-cat="hairs">💇 Hairs</button>
+                <button class="ns-subtab" data-cat="accessories">💍 Accessories</button>
+                <button class="ns-subtab" data-cat="items">🧪 Items</button>
+              </div>
+            </div>
+
+            <div class="toolbar">
+              <input type="text" id="gearSearch" class="ns-input" placeholder="Cari nama, efek, atau ID (mis. Kunai, Gauntlet, 1596)..." />
+              <select id="gearFilter" class="ns-select">
+                <option value="all">Semua Katalog</option>
+                <option value="owned">Hanya Dimiliki</option>
+              </select>
+              <select id="gearSort" class="ns-select">
+                <option value="id">Urut: ID</option>
+                <option value="dmg">Urut: Damage Tertinggi ↓</option>
+                <option value="acc">Urut: Akurasi / Crit / Dodge ↓</option>
+                <option value="name">Urut: Nama (A-Z)</option>
+              </select>
+              <select id="gearEffect" class="ns-select">
+                <option value="">Semua Efek</option>
+                <option value="stun">⚡ Stun / Restrict</option>
+                <option value="burn">🔥 Burn</option>
+                <option value="bleed">🩸 Bleed / Poison</option>
+                <option value="heal">💚 Heal / Recover HP</option>
+                <option value="purify">✨ Purify / Dispel</option>
+                <option value="cp">🌀 CP Recover / Drain</option>
+                <option value="crit">💥 Critical</option>
+                <option value="dodge">💨 Dodge / Accuracy</option>
+              </select>
+              <button id="btnUnlockAllGear" class="ns-btn ns-btn-gold">🔓 Unlock Semua</button>
+              <button id="btnPinGearOrder" class="ns-btn ns-btn-green" title="Dorong hasil filter & urutan ini ke Halaman 1 di dalam game">📌 Terapkan ke Hal. 1 In-Game</button>
+            </div>
+
+            <div id="gearList" class="item-grid"></div>
+            <div class="pager" id="gearPager"></div>
+          </div>
+
+          <div class="ns-card preview-pane">
+            <div class="ns-card-header">
+              <span>Preview Full Karakter &amp; Ikon</span>
+              <span id="gearPreviewTitle" class="ns-id-pill">Pilih item</span>
+            </div>
+            <div class="panzoom-bar">
+              <span>🖱️ Drag geser •</span>
+              <button class="ns-mini-btn" onclick="zoomStage('gearSwfStage', 0.2)">＋ Zoom</button>
+              <button class="ns-mini-btn" onclick="zoomStage('gearSwfStage', -0.2)">－ Zoom</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('gearSwfStage', 0, -25)">▲</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('gearSwfStage', 0, 25)">▼</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('gearSwfStage', -25, 0)">◀</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('gearSwfStage', 25, 0)">▶</button>
+              <button class="ns-mini-btn" onclick="resetStage('gearSwfStage')">↺ Reset</button>
+            </div>
+            <div id="gearSwfStage" class="swf-stage-box tall panzoom-stage"></div>
+            <div class="gear-detail-box">
+              <div id="gearIconBox" class="icon-swf-box">Ikon</div>
+              <div id="gearPreviewInfo" class="preview-meta flex-1">Klik tombol <strong>👁 Coba</strong> pada item di sebelah kiri untuk melihat karakter memakainya + ikon &amp; deskripsi lengkap.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 3: JUTSU ================= -->
+      <section class="ns-panel" id="tab-jutsu">
+        <div class="jutsu-cat-bar" id="jutsuCatTabs">
+          <button class="ns-jtab active" data-jcat="all">🌟 Semua</button>
+          <button class="ns-jtab jtab-wind" data-jcat="wind">🌪️ Wind</button>
+          <button class="ns-jtab jtab-fire" data-jcat="fire">🔥 Fire</button>
+          <button class="ns-jtab jtab-lightning" data-jcat="lightning">⚡ Thunder</button>
+          <button class="ns-jtab jtab-water" data-jcat="water">💧 Water</button>
+          <button class="ns-jtab jtab-earth" data-jcat="earth">🪨 Earth</button>
+          <button class="ns-jtab jtab-tai" data-jcat="taijutsu">🥋 Taijutsu</button>
+          <button class="ns-jtab jtab-gen" data-jcat="genjutsu">👁️ Genjutsu</button>
+          <button class="ns-jtab jtab-kin" data-jcat="kinjutsu">🏆 Kinjutsu / Clan</button>
+          <button class="ns-jtab jtab-evt" data-jcat="event">🎉 Event / Special</button>
+        </div>
+
+        <div class="split-layout">
+          <div class="ns-card list-pane">
+            <div class="ns-card-header">
+              <span>Daftar Jutsu (<span id="jutsuCatCount">0</span>)</span>
+              <div class="btn-group">
+                <button id="btnUnlockAllJutsu" class="ns-btn ns-btn-gold">🔓 Unlock Semua</button>
+                <button id="btnSaveJutsu" class="ns-btn ns-btn-green">💾 Save Jutsu</button>
+              </div>
+            </div>
+
+            <div class="toolbar">
+              <input type="text" id="jutsuSearch" class="ns-input" placeholder="Cari nama jutsu, efek, atau ID (mis. Tornado, S115, 178)..." />
+              <select id="jutsuFilter" class="ns-select">
+                <option value="owned">Dimiliki</option>
+                <option value="equipped">Terpasang (Equipped)</option>
+                <option value="all">Semua Katalog</option>
+              </select>
+              <select id="jutsuSort" class="ns-select">
+                <option value="dmg">Urut: Damage Tertinggi ↓</option>
+                <option value="id">Urut: ID</option>
+                <option value="cp">Urut: CP Terendah ↑</option>
+                <option value="cd">Urut: Cooldown Tercepat ↑</option>
+                <option value="name">Urut: Nama (A-Z)</option>
+              </select>
+              <select id="jutsuEffect" class="ns-select">
+                <option value="">Semua Efek</option>
+                <option value="stun">⚡ Stun / Restrict</option>
+                <option value="burn">🔥 Burn</option>
+                <option value="bleed">🩸 Bleed / Poison</option>
+                <option value="heal">💚 Heal / Recover HP</option>
+                <option value="purify">✨ Purify / Dispel</option>
+                <option value="cp">🌀 CP Recover / Drain</option>
+                <option value="crit">💥 Critical</option>
+                <option value="dodge">💨 Dodge / Accuracy</option>
+              </select>
+            </div>
+
+            <div id="jutsuList" class="jutsu-game-grid"></div>
+            <div class="pager" id="jutsuPager"></div>
+          </div>
+
+          <div class="ns-card preview-pane">
+            <div class="ns-card-header">
+              <span id="jutsuDetailTitle">Pilih Jutsu</span>
+              <span id="jutsuPreviewTitle" class="ns-id-pill">-</span>
+            </div>
+
+            <!-- Classic In-Game Jutsu Detail Card (Icon + CP/DMG/CD + Desc) -->
+            <div id="jutsuDetailCard" class="jutsu-detail-card">
+              <div class="jutsu-detail-top">
+                <div id="jutsuIconStage" class="jutsu-icon-box">Ikon</div>
+                <div class="jutsu-stats-col">
+                  <div class="jstat lv"><span id="jStatLv">Lv. 1</span> <span id="jStatType" class="jstat-type-badge">-</span></div>
+                  <div class="jstat cp">🌀 CP: <strong id="jStatCp">0</strong></div>
+                  <div class="jstat dmg">⚔️ DMG: <strong id="jStatDmg">0</strong></div>
+                  <div class="jstat cd">⏱️ CD: <strong id="jStatCd">0</strong></div>
+                </div>
+              </div>
+              <div id="jStatDesc" class="jutsu-desc-box">Klik salah satu Jutsu di daftar kiri untuk melihat ikon, CP, Damage, Cooldown, dan efek lengkapnya.</div>
+              <div class="btn-group mt-8" id="jDetailActions"></div>
+            </div>
+
+            <!-- Optional Animation Preview (hidden by default, user asked for Icon!) -->
+            <div id="jutsuAnimWrap" style="display:none;margin-top:10px;">
+              <div class="panzoom-bar">
+                <span>🎬 Animasi SWF •</span>
+                <button class="ns-mini-btn" onclick="zoomStage('jutsuSwfStage', 0.2)">＋</button>
+                <button class="ns-mini-btn" onclick="zoomStage('jutsuSwfStage', -0.2)">－</button>
+                <button class="ns-mini-btn" onclick="resetStage('jutsuSwfStage')">↺</button>
+                <button class="ns-mini-btn" onclick="closeJutsuAnim()">✕ Tutup</button>
+              </div>
+              <div id="jutsuSwfStage" class="swf-stage-box panzoom-stage" style="min-height:220px;"></div>
+            </div>
+
+            <div class="ns-subheader mt-12">Slot Jutsu Terpasang (Maks 8)</div>
+            <div id="equippedJutsuSlots" class="jutsu-slots"></div>
+            <div class="btn-group mt-8">
+              <button id="btnClearJutsuSlots" class="ns-btn ns-btn-red">🗑️ Clear Slot</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 4: TALENT (BLOODLINE) ================= -->
+      <section class="ns-panel" id="tab-talent">
+        <div class="ns-card">
+          <div class="ns-card-header">
+            <span>Pengaturan Talent / Bloodline</span>
+            <div class="btn-group">
+              <label class="inline-label">TP: <input type="number" id="blPoints" class="ns-input sm" /></label>
+              <button id="btnBlMaxAll" class="ns-btn ns-btn-gold">⚡ Max Lv.10 Talent Aktif</button>
+              <button id="btnBlPresetTop3" class="ns-btn ns-btn-green">🏆 Preset Top 3 (Mirror+Lava+Forest)</button>
+            </div>
+          </div>
+          <div id="bloodlineGrid" class="talent-grid"></div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 5: SENJUTSU ================= -->
+      <section class="ns-panel" id="tab-senjutsu">
+        <div class="ns-card">
+          <div class="ns-card-header">
+            <span>Pengaturan Senjutsu</span>
+            <div class="btn-group">
+              <label class="inline-label">Sistem:
+                <select id="sjSystem" class="ns-select">
+                  <option value="2">Toad Senjutsu (2)</option>
+                  <option value="3">Snake Senjutsu (3)</option>
+                </select>
+              </label>
+              <label class="inline-label">SS: <input type="number" id="sjSS" class="ns-input sm" /></label>
+              <button id="btnSjMaxAll" class="ns-btn ns-btn-gold">⚡ Max Semua Lv.10 + Sage Mode</button>
+            </div>
+          </div>
+          <div id="senjutsuGrid" class="senjutsu-grid"></div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 6: PETS ================= -->
+      <section class="ns-panel" id="tab-pets">
+        <div class="split-layout">
+          <div class="ns-card list-pane">
+            <div class="ns-card-header">
+              <span>Pet Dimiliki (<span id="ownedPetCount">0</span>)</span>
+              <button id="btnAddAllTails" class="ns-btn ns-btn-gold">🦊 Tambah Semua 9 Tailed Beast</button>
+            </div>
+            <div id="ownedPetsList" class="pet-owned-list"></div>
+
+            <div class="ns-subheader mt-12">Katalog Semua Pet (170 Pet)</div>
+            <div class="toolbar">
+              <input type="text" id="petSearch" class="ns-input" placeholder="Cari nama / ID pet (mis. Kyubi, 65)..." />
+            </div>
+            <div id="petCatalogList" class="item-grid"></div>
+            <div class="pager" id="petPager"></div>
+          </div>
+
+          <div class="ns-card preview-pane">
+            <div class="ns-card-header">
+              <span>Live SWF Pet Viewer</span>
+              <span id="petPreviewTitle" class="ns-id-pill">-</span>
+            </div>
+            <div class="panzoom-bar">
+              <span>🖱️ Drag geser •</span>
+              <button class="ns-mini-btn" onclick="zoomStage('petSwfStage', 0.2)">＋ Zoom</button>
+              <button class="ns-mini-btn" onclick="zoomStage('petSwfStage', -0.2)">－ Zoom</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('petSwfStage', 0, -25)">▲</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('petSwfStage', 0, 25)">▼</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('petSwfStage', -25, 0)">◀</button>
+              <button class="ns-mini-btn" onclick="nudgeStage('petSwfStage', 25, 0)">▶</button>
+              <button class="ns-mini-btn" onclick="resetStage('petSwfStage')">↺ Reset</button>
+            </div>
+            <div id="petSwfStage" class="swf-stage-box tall panzoom-stage"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 7: FRIENDS ================= -->
+      <section class="ns-panel" id="tab-friends">
+        <div class="split-layout">
+          <div class="ns-card list-pane">
+            <div class="ns-card-header">
+              <span>Daftar Teman (Friend List &amp; Challenge)</span>
+              <button id="btnNewFriend" class="ns-btn ns-btn-green">+ Tambah Teman</button>
+            </div>
+            <div id="friendsGrid" class="friends-grid"></div>
+          </div>
+
+          <div class="ns-card preview-pane">
+            <div class="ns-card-header">
+              <span>Edit Teman</span>
+              <span id="friendEditId" class="ns-id-pill">-</span>
+            </div>
+            <div id="friendEditorForm" class="friend-form">
+              <div class="friend-avatar-row">
+                <img id="fAvatarPreview" src="" alt="Avatar" class="friend-avatar-lg" />
+                <div class="field flex-1">
+                  <label>Nama Teman</label>
+                  <input type="text" id="fName" class="ns-input" />
+                </div>
+              </div>
+              <div class="form-row-3">
+                <div class="field"><label>Level</label><input type="number" id="fLevel" class="ns-input" /></div>
+                <div class="field">
+                  <label>Gender</label>
+                  <select id="fGender" class="ns-select">
+                    <option value="0">Pria (0)</option>
+                    <option value="1">Wanita (1)</option>
+                  </select>
+                </div>
+                <div class="field"><label>HP / CP</label><input type="number" id="fHp" class="ns-input" /></div>
+              </div>
+              <div class="form-row-2">
+                <div class="field"><label>Hair SWF</label><input type="text" id="fHair" class="ns-input" /></div>
+                <div class="field"><label>Face SWF</label><input type="text" id="fFace" class="ns-input" /></div>
+                <div class="field"><label>Weapon</label><input type="text" id="fWpn" class="ns-input" /></div>
+                <div class="field"><label>Body Set</label><input type="text" id="fSet" class="ns-input" /></div>
+                <div class="field"><label>Back Item</label><input type="text" id="fBack" class="ns-input" /></div>
+                <div class="field"><label>Elemen (F,Wa,Wi,E,L)</label><input type="text" id="fElements" class="ns-input" placeholder="80,0,80,80,0" /></div>
+              </div>
+              <div class="field">
+                <label>Equipped Jutsu (pisah koma)</label>
+                <input type="text" id="fJutsu" class="ns-input" />
+              </div>
+              <div class="btn-group mt-8">
+                <button id="btnSaveFriend" class="ns-btn ns-btn-gold">💾 Save Teman</button>
+                <button id="btnDelFriend" class="ns-btn ns-btn-red">🗑️ Hapus Teman</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 8: WORLD, BOSSES, VILLAGE & MUSIC ================= -->
+      <section class="ns-panel" id="tab-world">
+        <div class="world-top-bar">
+          <div class="subtab-bar" id="worldSubtabs">
+            <button type="button" class="ns-subtab active" data-subpanel="wsub-map">🗺️ Map &amp; XP</button>
+            <button type="button" class="ns-subtab" data-subpanel="wsub-tooltip">🎨 Tooltip &amp; Font</button>
+            <button type="button" class="ns-subtab" data-subpanel="wsub-music">🎵 Music Studio</button>
+            <button type="button" class="ns-subtab" data-subpanel="wsub-boss">👹 Boss &amp; Eudemon</button>
+          </div>
+          <div class="btn-group">
+            <button id="btnWorldSave" class="ns-btn ns-btn-gold">💾 Simpan World</button>
+            <button id="btnWorldReload" class="ns-btn ns-btn-wood">↻ Reload</button>
+            <button id="btnWorldReset" class="ns-btn ns-btn-red">↺ Reset Default</button>
+          </div>
+        </div>
+
+        <!-- SUB 1: MAP & XP -->
+        <div class="subpanel active" id="wsub-map">
+          <div class="world-grid-2">
+            <!-- Village / Map Switcher -->
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span>🗺️ Tampilan Desa (Village Map SWF)</span>
+                <label class="ns-btn ns-btn-green file-btn" style="padding:4px 10px;font-size:12px;">
+                  ⬆ Upload Map .swf
+                  <input type="file" id="mapUploadInput" accept=".swf" hidden />
+                </label>
+              </div>
+              <div id="villageMapsList" class="world-list"></div>
+            </div>
+
+            <!-- XP Multiplier & Event Boss Settings -->
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span>⚡ XP Multiplier &amp; Event Settings</span>
+              </div>
+              <div class="field mb-8">
+                <label>⚡ XP Multiplier (Misi &amp; Boss)</label>
+                <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                  <input type="number" id="wXpMult" class="ns-input" min="1" max="100" step="1" style="width:76px;" />
+                  <button type="button" class="ns-mini-btn xp-mult-btn" data-xpmult="1">×1</button>
+                  <button type="button" class="ns-mini-btn xp-mult-btn" data-xpmult="2">×2</button>
+                  <button type="button" class="ns-mini-btn xp-mult-btn" data-xpmult="5">×5</button>
+                  <button type="button" class="ns-mini-btn xp-mult-btn" data-xpmult="10">×10</button>
+                </div>
+              </div>
+              <div class="field mb-8" style="border-top:1px solid rgba(255,210,130,0.2);padding-top:8px;">
+                <label>🎄 Event Launcher (11 Panel Christmas &amp; Thanksgiving NS CC)</label>
+                <select id="wCustomEventPanel" class="ns-input">
+                  <option value="Panel_Christmas_2014_Menu.swf">🎄 Christmas 2014 Hub Menu (Panel_Christmas_2014_Menu)</option>
+                  <option value="Panel_Christmas_2014_Battle.swf">⚔️ Christmas 2014 Boss Battle (Panel_Christmas_2014_Battle)</option>
+                  <option value="Panel_christmas_2015_MinigameCover.swf">🎮 Christmas 2015 Minigame Cover</option>
+                  <option value="Popup_christmas_2015_mini_game.swf">❄️ Christmas 2015 Minigame Langsung</option>
+                  <option value="popup_4th_claim_code_christmas.swf">🎁 Christmas Claim Code &amp; Package</option>
+                  <option value="Popup_Thanksgiving_2015_Menu.swf">🦃 Thanksgiving 2015 Hub Menu</option>
+                  <option value="thanksgiving_battle.swf">⚔️ Thanksgiving Boss Battle</option>
+                  <option value="Panel_thanksgiving_2015_MinigameCover.swf">🎮 Thanksgiving 2015 Minigame Cover</option>
+                  <option value="Popup_Thanksgiving_2015_mini_game.swf">🍂 Thanksgiving 2015 Minigame Langsung</option>
+                  <option value="Popup_thanksgiving_skill_Package.swf">🔥 Thanksgiving Skill Package</option>
+                  <option value="Panel_2017_thanksgiving_Gacha.swf">🎰 Thanksgiving 2017 Gacha</option>
+                  <option value="default">↺ Default (Father's Day 2017)</option>
+                </select>
+                <div class="item-meta" style="margin-top:4px;">Klik tombol Event di sidebar kiri in-game (slot Father's Day) untuk langsung membuka panel terpilih tanpa restart game!</div>
+              </div>
+              <div class="field mb-8" style="border-top:1px solid rgba(255,210,130,0.2);padding-top:8px;">
+                <label>🎛️ Panel Ikon Kiri &amp; Kanan In-Game (Show / Hide)</label>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+                  <button type="button" id="btnToggleLeftSidebar" class="ns-btn ns-btn-green">◀ Panel Kiri (Event): ON</button>
+                  <button type="button" id="btnToggleRightSidebar" class="ns-btn ns-btn-green">▶ Panel Kanan (Utility): ON</button>
+                </div>
+                <div class="item-meta" style="margin-top:5px;">Sembunyikan panel ikon kiri/kanan agar peta desa lebih lega (Event Hub tetap bisa diakses lewat <strong>Hunting House → Event Boss</strong>). Berlaku setelah launch ulang Flash!</div>
+              </div>
+              <div class="field mb-8">
+                <label>Genzu Chronicles Chapter</label>
+                <select id="wGenzuChapter" class="ns-select">
+                  <option value="1">Chapter 1</option>
+                  <option value="2">Chapter 2</option>
+                  <option value="3">Chapter 3</option>
+                  <option value="4">Chapter 4 (Semua Terbuka!)</option>
+                </select>
+              </div>
+              <div class="field mb-8">
+                <label>Boss Base Reward (pisah koma, mis: xp_50000, gold_100000)</label>
+                <input type="text" id="wBossBase" class="ns-input" />
+              </div>
+              <div class="field">
+                <label>Boss Drop Items (pisah koma, mis: item_600, item_604, wpn_1596)</label>
+                <input type="text" id="wBossItems" class="ns-input" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB 2: TOOLTIP & FONT STUDIO -->
+        <div class="subpanel" id="wsub-tooltip">
+          <div class="world-grid-2">
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span>🎨 Pengaturan Font &amp; Ukuran Tooltip In-Game</span>
+              </div>
+              <p class="world-tip mb-8">Mengatur ukuran &amp; jenis font untuk <strong>semua kotak preview deskripsi</strong> di dalam game (Item, Gear, Shop, Jutsu, Talent, Senjutsu, Pet).</p>
+              <div class="field mb-8">
+                <label>Ukuran Font Tooltip: <strong id="ttSizeLabel">12</strong> pt</label>
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+                  <input type="range" id="ttFontSizeRange" min="9" max="18" step="1" value="12" style="flex:1;min-width:140px;" />
+                  <input type="number" id="ttFontSize" class="ns-input" min="9" max="20" value="12" style="width:72px;" />
+                </div>
+                <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
+                  <button type="button" class="ns-mini-btn tt-size-preset" data-ttsize="10">10pt (Mini)</button>
+                  <button type="button" class="ns-mini-btn tt-size-preset" data-ttsize="12">12pt (Rapi)</button>
+                  <button type="button" class="ns-mini-btn tt-size-preset" data-ttsize="14">14pt (Sedang)</button>
+                  <button type="button" class="ns-mini-btn tt-size-preset" data-ttsize="16">16pt (Bawaan)</button>
+                </div>
+              </div>
+              <div class="field mb-8">
+                <label>Jenis Font Tooltip</label>
+                <select id="ttFontFamily" class="ns-select">
+                  <option value="Verdana">Verdana (Bawaan Rapi)</option>
+                  <option value="Arial">Arial (Bersih)</option>
+                  <option value="Tahoma">Tahoma (Padat &amp; Tajam)</option>
+                  <option value="Segoe UI">Segoe UI (Modern)</option>
+                  <option value="Calibri">Calibri (Halus)</option>
+                  <option value="Trebuchet MS">Trebuchet MS (Stylish)</option>
+                  <option value="Georgia">Georgia (Klasik)</option>
+                  <option value="Consolas">Consolas (Monospace)</option>
+                  <option value="Courier New">Courier New (Retro)</option>
+                </select>
+              </div>
+              <button type="button" id="btnApplyTooltipStyle" class="ns-btn ns-btn-gold" style="width:100%;padding:10px;">✨ Terapkan Font &amp; Ukuran ke Game SWF</button>
+              <div class="world-tip mt-8">Setelah diterapkan, klik <strong>🔄 RESTART ALL</strong> di Control Center agar Flash memuat font baru.</div>
+            </div>
+
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span>👁️ Live Preview Kotak Tooltip In-Game</span>
+              </div>
+              <div id="ttLivePreview" class="tooltip-live-preview">
+                <div style="font-weight:bold;">wpn_9001 | Golden Ring Khakkhara [SW]</div>
+                <div>(Weapon)</div>
+                <div style="margin-top:6px;">Level: 90 &nbsp;|&nbsp; Damage: 655</div>
+                <div style="margin-top:6px;">Increases accuracy by 38%. Restores 8% HP on attack. +15% Purify chance each turn. Clan Relic: 20% chance to trigger Full Guard.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB 3: MUSIC STUDIO -->
+        <div class="subpanel" id="wsub-music">
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>🎵 Music Studio (BGM In-Game)</span>
+              <div class="btn-group">
+                <label class="ns-btn ns-btn-green file-btn" style="padding:4px 10px;font-size:12px;">
+                  ⬆ Upload .mp3
+                  <input type="file" id="musicUploadInput" accept=".mp3,audio/mpeg" hidden />
+                </label>
+                <button id="btnApplyMusic" class="ns-btn ns-btn-gold" style="padding:4px 10px;font-size:12px;">🎵 Terapkan ke Game</button>
+              </div>
+            </div>
+            <div class="music-preview-bar">
+              <span id="musicNowPlaying">Preview Musik: -</span>
+              <audio id="musicAudioPlayer" controls style="height:30px;width:240px;"></audio>
+            </div>
+            <div id="musicTracksList" class="world-list"></div>
+            <div class="ns-subheader mt-8">File MP3 Custom Terupload</div>
+            <div id="musicCustomList" class="stats-pills"></div>
+          </div>
+        </div>
+
+        <!-- SUB 4: BOSS & EUDEMON GARDEN -->
+        <div class="subpanel" id="wsub-boss">
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>👹 Eudemon Garden &amp; Hunting House Bosses</span>
+            </div>
+            <div class="world-grid-2">
+              <div>
+                <div class="ns-subheader" style="display:flex;justify-content:space-between;align-items:center;">
+                  <span>⛩️ Eudemon Garden Boss Rooms (<span id="eudemonCount">0</span>)</span>
+                  <button id="btnAddEudemonRoom" class="ns-mini-btn">+ Tambah Room Boss</button>
+                </div>
+                <div id="eudemonRoomsList" class="boss-scroll-list"></div>
+              </div>
+
+              <div>
+                <div class="ns-subheader">🏹 Hunting House Zones (zone0 – zone5)</div>
+                <div id="huntingZonesList" class="boss-scroll-list" style="max-height:220px;"></div>
+
+                <div class="ns-subheader mt-8">📖 Daftar Semua Boss Verified (<span id="enemyTotalCount">0</span>)</div>
+                <input type="text" id="enemySearchInput" class="ns-input mb-4" placeholder="Cari nama / ID boss (mis. Minotaur, Cerberus, enemy501)..." />
+                <div id="enemyRefList" class="boss-scroll-list" style="max-height:170px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 9: REWARDS & SHOPS ================= -->
+      <section class="ns-panel" id="tab-rewards">
+        <div class="world-top-bar">
+          <div class="subtab-bar" id="rewardsSubtabs">
+            <button type="button" class="ns-subtab active" data-subpanel="rsub-scratch">🎟️ Scratch Card</button>
+            <button type="button" class="ns-subtab" data-subpanel="rsub-friend">🤝 Friendship &amp; Shops</button>
+            <button type="button" class="ns-subtab" data-subpanel="rsub-daily">📅 Hourly / Daily Login</button>
+          </div>
+          <div class="btn-group">
+            <button id="btnRewardsSave" class="ns-btn ns-btn-gold">💾 Simpan Rewards</button>
+            <button id="btnMaxShopPoints" class="ns-btn ns-btn-green">💎 Max Prestige &amp; PvP (999k)</button>
+          </div>
+        </div>
+
+        <div class="subpanel active" id="rsub-scratch">
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>🎟️ Ninja Scratch Card (Hadiah Variasi)</span>
+              <button id="btnAddScratchPrize" class="ns-mini-btn">+ Tambah Hadiah</button>
+            </div>
+            <div class="form-row-2 mb-8">
+              <div class="field"><label>Gosokan Gratis / Hari</label><input type="number" id="wScratchRemain" class="ns-input" min="1" max="999" /></div>
+              <div class="field"><label>Diskon Token (3 Token)</label>
+                <select id="wScratchDiscount" class="ns-select">
+                  <option value="true">Aktif (3 Token)</option>
+                  <option value="false">Normal</option>
+                </select>
+              </div>
+            </div>
+            <div id="scratchPoolList" class="boss-scroll-list"></div>
+          </div>
+        </div>
+
+        <div class="subpanel" id="rsub-friend">
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>🤝 Friendship Shop</span>
+              <button id="btnAddFriendReward" class="ns-mini-btn">+ Tambah Item</button>
+            </div>
+            <div class="form-row-2 mb-8">
+              <div class="field"><label>Friendship Kunai</label><input type="number" id="wFriendKunai" class="ns-input" min="0" max="999999" /></div>
+              <div class="field"><label>Clan Shop &amp; PvP Shop</label><div class="stat-pill" style="margin-top:4px;">✅ Auto-Save ke Inventaris Aktif</div></div>
+            </div>
+            <div id="friendshipShopList" class="boss-scroll-list"></div>
+          </div>
+        </div>
+
+        <div class="subpanel" id="rsub-daily">
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>📅 Hourly / Daily Login Reward (31 Stempel)</span>
+              <span class="world-tip">Format: <code>token_500</code>, <code>gold_250000</code>, <code>wpn1596_1</code>, <code>back688_1</code>, <code>skill966_1</code>, <code>pet65_1</code></span>
+            </div>
+            <div class="form-row-3 mb-8">
+              <div class="field"><label>Banner Baris 1</label><input type="text" id="wDailyDesc1" class="ns-input" /></div>
+              <div class="field"><label>Banner Baris 2</label><input type="text" id="wDailyDesc2" class="ns-input" /></div>
+              <div class="field"><label>Banner Baris 3</label><input type="text" id="wDailyDesc3" class="ns-input" /></div>
+            </div>
+            <div id="dailyLoginGrid" class="daily-31-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB CLAN MANAGER ================= -->
+      <section class="ns-panel" id="tab-clans">
+        <div class="ns-card mb-8" style="padding:10px 14px;">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <span class="ns-id-pill" id="cmSeasonPill">⚔ Season 01</span>
+              <span class="ns-id-pill" id="cmStatsPill">⛩️ 0 Klan • 0 Member • 0 Request</span>
+            </div>
+            <div class="btn-group">
+              <button id="cmBtnNew" class="ns-btn ns-btn-green">➕ Buat Klan Baru</button>
+              <button id="cmBtnBoostRep" class="ns-btn ns-btn-blue">🎲 Boost Rep Harian</button>
+              <button id="cmBtnRefresh" class="ns-btn ns-btn-gold">🔄 Refresh</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:minmax(300px,1fr) minmax(420px,1.55fr);gap:12px;align-items:start;">
+          <!-- LEFT: CLAN LEADERBOARD -->
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>🏆 Clan Leaderboard</span>
+              <span class="world-tip">Urut Reputasi Tertinggi</span>
+            </div>
+            <input type="text" id="cmSearchClan" class="ns-input mb-8" placeholder="🔍 Cari nama, tag, atau ID klan..." />
+            <div id="cmLeaderboardList" style="max-height:620px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;"></div>
+          </div>
+
+          <!-- RIGHT: CLAN EDITOR + REQUESTS + MEMBERS -->
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <!-- A. Clan Settings & Buildings -->
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span id="cmEditorTitle">⚙️ Edit Detail Klan</span>
+                <div class="btn-group">
+                  <button id="cmBtnSave" class="ns-btn ns-btn-gold">💾 Simpan Klan</button>
+                  <button id="cmBtnDelete" class="ns-btn ns-btn-red">🗑️ Hapus Klan</button>
+                </div>
+              </div>
+              <input type="hidden" id="cmId" />
+              <div class="form-row-3 mb-8">
+                <div class="field"><label>Nama Klan</label><input type="text" id="cmName" class="ns-input" placeholder="SGB Clan" /></div>
+                <div class="field"><label>Tag Klan</label><input type="text" id="cmTag" class="ns-input" placeholder="SGB" maxlength="10" /></div>
+                <div class="field"><label>Clan Master</label><input type="text" id="cmMasterName" class="ns-input" placeholder="Aizakme" /></div>
+              </div>
+              <div class="form-row-4 mb-8" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;">
+                <div class="field"><label>Reputation</label><input type="number" id="cmRep" class="ns-input" min="0" /></div>
+                <div class="field"><label>Clan Gold</label><input type="number" id="cmGold" class="ns-input" min="0" /></div>
+                <div class="field"><label>Clan Token</label><input type="number" id="cmToken" class="ns-input" min="0" /></div>
+                <div class="field"><label>Max Slots</label><input type="number" id="cmSlots" class="ns-input" min="10" max="100" /></div>
+              </div>
+              <div class="field mb-8">
+                <label>Pengumuman Klan (Announcement)</label>
+                <input type="text" id="cmAnnouncement" class="ns-input" placeholder="Pengumuman klan..." />
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;">
+                <div class="field">
+                  <label>🍜 Ramen Lv</label>
+                  <select id="cmBldRamen" class="ns-select"><option value="0">Lv 0</option><option value="1">Lv 1</option><option value="2">Lv 2</option><option value="3">Lv 3 (Max)</option></select>
+                </div>
+                <div class="field">
+                  <label>♨️ Hot Spring Lv</label>
+                  <select id="cmBldHotSpring" class="ns-select"><option value="0">Lv 0</option><option value="1">Lv 1</option><option value="2">Lv 2</option><option value="3">Lv 3 (Max)</option></select>
+                </div>
+                <div class="field">
+                  <label>⛩️ Temple Lv</label>
+                  <select id="cmBldTemple" class="ns-select"><option value="0">Lv 0</option><option value="1">Lv 1</option><option value="2">Lv 2</option><option value="3">Lv 3 (Max)</option></select>
+                </div>
+                <div class="field">
+                  <label>⚔️ Training Hall Lv</label>
+                  <select id="cmBldTraining" class="ns-select"><option value="0">Lv 0</option><option value="1">Lv 1</option><option value="2">Lv 2</option><option value="3">Lv 3 (Max)</option></select>
+                </div>
+              </div>
+            </div>
+
+            <!-- B. Pending Request Waiting List -->
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span>📩 Request Waiting List (<strong id="cmReqCount">0</strong>)</span>
+                <button id="cmBtnRejectAll" class="ns-mini-btn">🧹 Tolak Semua</button>
+              </div>
+              <div id="cmRequestList" style="display:flex;flex-direction:column;gap:6px;"></div>
+            </div>
+
+            <!-- C. Member Management -->
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span>👥 Daftar Member Klan (<strong id="cmMemberCount">0</strong>)</span>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap;">
+                <input type="text" id="cmCandSearch" class="ns-input" style="max-width:190px;" placeholder="Filter karakter/friend..." />
+                <select id="cmCandSelect" class="ns-select" style="flex:1;min-width:220px;"></select>
+                <button id="cmBtnAddMember" class="ns-btn ns-btn-green">➕ Tambah Member</button>
+              </div>
+              <div id="cmMemberList" style="max-height:300px;overflow-y:auto;display:flex;flex-direction:column;gap:5px;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB ACCOUNTS (20 AKUN) ================= -->
+      <section class="ns-panel" id="tab-accounts">
+        <div class="ns-card mb-8" style="padding:10px 14px;">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <span class="ns-id-pill" id="accStatsPill">🔐 20 Akun • 70 Karakter</span>
+              <span class="ns-id-pill" id="accCurrentUserPill">👤 Login: -</span>
+            </div>
+            <div class="btn-group">
+              <button id="accBtnNew" class="ns-btn ns-btn-green">➕ Buat Akun Baru</button>
+              <button id="accBtnRefresh" class="ns-btn ns-btn-gold">🔄 Refresh</button>
+              <button id="accBtnLogout" class="ns-btn ns-btn-red">🚪 Logout / Ganti Akun</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:minmax(330px,1.15fr) minmax(380px,1.35fr);gap:12px;align-items:start;">
+          <!-- LEFT: DAFTAR 20 AKUN -->
+          <div class="ns-card">
+            <div class="ns-card-header">
+              <span>📋 Daftar Akun Shinobi (Maks 6 Char/Akun)</span>
+            </div>
+            <input type="text" id="accSearch" class="ns-input mb-8" placeholder="🔍 Cari username, kode 6 digit, atau nama karakter..." />
+            <div id="accList" style="max-height:600px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;"></div>
+          </div>
+
+          <!-- RIGHT: EDITOR AKUN & SLOT KARAKTER -->
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span id="accEditorTitle">⚙️ Detail Akun</span>
+                <div class="btn-group">
+                  <button id="accBtnSave" class="ns-btn ns-btn-gold">💾 Simpan Akun</button>
+                  <button id="accBtnResetCode" class="ns-btn ns-btn-blue">🎲 Acak Kode 6 Digit</button>
+                  <button id="accBtnDelete" class="ns-btn ns-btn-red">🗑️ Hapus</button>
+                </div>
+              </div>
+              <input type="hidden" id="accId" />
+              <div class="form-row-2 mb-8">
+                <div class="field"><label>Username Login</label><input type="text" id="accUsername" class="ns-input" placeholder="aizakme" /></div>
+                <div class="field"><label>Kode Unik (6 Digit Angka)</label><input type="text" id="accCode" class="ns-input" maxlength="6" placeholder="100202" /></div>
+              </div>
+              <div class="form-row-2 mb-8">
+                <div class="field"><label>Nama Tampilan</label><input type="text" id="accDisplayName" class="ns-input" placeholder="Aizakme (Admin Utama)" /></div>
+                <div class="field">
+                  <label>Role Akun</label>
+                  <select id="accRole" class="ns-select">
+                    <option value="player">Player (Emblem 6 Slot)</option>
+                    <option value="admin">Admin Server</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="ns-card">
+              <div class="ns-card-header">
+                <span>🥷 Karakter dalam Akun (<strong id="accCharCount">0 / 6</strong>)</span>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap;">
+                <select id="accAssignSelect" class="ns-select" style="flex:1;min-width:220px;"></select>
+                <button id="accBtnAssignChar" class="ns-btn ns-btn-green">➕ Pindah ke Akun Ini</button>
+              </div>
+              <div id="accCharList" style="display:flex;flex-direction:column;gap:6px;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TAB 10: DATABASE JSON ================= -->
+      <section class="ns-panel" id="tab-database">
+        <div class="ns-card">
+          <div class="ns-card-header">
+            <span>Editor Database Langsung (JSON)</span>
+            <div class="btn-group">
+              <select id="dbTarget" class="ns-select">
+                <option value="characters">server/characters.json</option>
+                <option value="friends">server/friends.json</option>
+                <option value="world">server/world-config.json</option>
+              </select>
+              <button id="btnDbSave" class="ns-btn ns-btn-gold">💾 Simpan JSON ke Server</button>
+              <button id="btnDbDownload" class="ns-btn ns-btn-blue">⬇ Export Backup .json</button>
+              <label class="ns-btn ns-btn-green file-btn">⬆ Import .json <input type="file" id="dbUpload" accept=".json" hidden /></label>
+            </div>
+          </div>
+          <textarea id="dbEditor" class="ns-code-area" spellcheck="false"></textarea>
+        </div>
+      </section>
+    </main>
+
+    <!-- FLOATING SAVE BUTTON -->
+    <button id="btnFloatingSave" class="floating-save-btn" title="Simpan perubahan pada tab aktif">
+      💾 <span id="floatingSaveText">SAVE KARAKTER</span>
+    </button>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="ns-toast"></div>
+  </div>
+
+  <!-- SHINOBI LOGIN GATE OVERLAY (USERNAME ONLY) -->
+  <div id="nsAuthGate" style="
+    position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at top, rgba(49,32,21,0.97), rgba(15,10,6,0.99));
+    backdrop-filter:blur(6px);
+  ">
+    <div style="
+      width:min(400px,92vw);padding:26px 24px;border-radius:14px;
+      background:#241810;border:2px solid #c8922e;box-shadow:0 20px 60px rgba(0,0,0,0.75);
+      color:#f4e3c1;font-family:'Segoe UI',sans-serif;
+    ">
+      <div style="text-align:center;margin-bottom:18px;">
+        <div style="font-size:32px;margin-bottom:4px;">⛩️</div>
+        <h2 style="margin:0;color:#f5c242;letter-spacing:1px;font-size:20px;">NINJA SAGA SERVER LOGIN</h2>
+        <p style="margin:5px 0 0;font-size:12px;color:#b59c7a;">Masuk cukup dengan Username Akun Anda</p>
+      </div>
+      <div style="margin-bottom:14px;">
+        <label style="display:block;font-size:12px;font-weight:700;color:#e3b866;margin-bottom:4px;">Username Akun</label>
+        <input id="gateUsername" type="text" class="ns-input" value="aizakme" placeholder="contoh: aizakme" autocomplete="username" style="width:100%;padding:10px;font-size:14px;" />
+      </div>
+      <div id="gateError" style="display:none;margin-bottom:12px;padding:8px 10px;border-radius:6px;background:#7f1d1d;color:#fecaca;font-size:12px;"></div>
+      <button id="gateLoginBtn" class="ns-btn ns-btn-gold" style="width:100%;padding:11px;font-size:14px;font-weight:800;">🔓 MASUK PANEL SHINOBI</button>
+      <div style="margin-top:12px;text-align:center;font-size:11px;color:#b59c7a;">
+        Akun Admin Default: <code style="color:#f5c242;">aizakme</code> • Tanpa Kode / Password
+      </div>
+    </div>
+  </div>
+
+  <script src="/admin/app.js"></script>
+  <script src="/admin/world-admin.js"></script>
+  <script src="/admin/clan-admin.js"></script>
+  <script src="/admin/account-admin.js"></script>
+</body>
+</html>

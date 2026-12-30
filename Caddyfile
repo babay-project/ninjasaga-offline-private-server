@@ -1,0 +1,11 @@
+# Caddy melayani seluruh domain lokal ninjasaga.offline (HTTP & HTTPS) -> Node :8080
+# Domain ninjasaga.cc sengaja TIDAK diblokir agar bisa tetap main NS CC online!
+
+http://ninjasaga.offline, http://www.ninjasaga.offline, http://cdn.ninjasaga.offline, http://amf.ninjasaga.offline {
+	reverse_proxy 127.0.0.1:8080
+}
+
+ninjasaga.offline, www.ninjasaga.offline, cdn.ninjasaga.offline, amf.ninjasaga.offline, localhost {
+	reverse_proxy 127.0.0.1:8080
+	tls internal
+}

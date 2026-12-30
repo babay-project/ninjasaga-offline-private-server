@@ -1,0 +1,1214 @@
+[
+  {
+    "id": 100,
+    "clan_id": 100,
+    "name": "SGB Clan",
+    "clan_name": "SGB Clan",
+    "tag": "SGB",
+    "master_id": 1,
+    "master_name": "Aizakme",
+    "member_slots": 30,
+    "member_number": 8,
+    "reputation": 1250000,
+    "gold": 98000000,
+    "token": 79900,
+    "announcement": "SGB Clan — #1 Top Clan Season 01! Solid & Tak Terkalahkan!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 1,
+        "character_name": "Aizakme",
+        "character_level": 163,
+        "level": 163,
+        "stamina": 200,
+        "max_stamina": 200,
+        "reputation": 200000,
+        "donate_golds": 50000000,
+        "donate_tokens": 50000,
+        "role": 1
+      },
+      {
+        "character_id": 9061,
+        "character_name": "[SGB] Kage_X",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 175000,
+        "donate_golds": 10000000,
+        "donate_tokens": 10000,
+        "role": 0
+      },
+      {
+        "character_id": 9062,
+        "character_name": "SGB | Ryujin",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 175000,
+        "donate_golds": 10000000,
+        "donate_tokens": 10000,
+        "role": 0
+      },
+      {
+        "character_id": 9063,
+        "character_name": "SGB_Bintang99",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 175000,
+        "donate_golds": 10000000,
+        "donate_tokens": 10000,
+        "role": 0
+      },
+      {
+        "character_id": 9064,
+        "character_name": "[SGB]_Shad0w",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 175000,
+        "donate_golds": 10000000,
+        "donate_tokens": 10000,
+        "role": 0
+      },
+      {
+        "character_id": 9065,
+        "character_name": "SGB | Naira_98",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 175000,
+        "donate_golds": 10000000,
+        "donate_tokens": 10000,
+        "role": 0
+      },
+      {
+        "character_id": 9066,
+        "character_name": "[SGB]_SoraChan",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 175000,
+        "donate_golds": 10000000,
+        "donate_tokens": 10000,
+        "role": 0
+      },
+      {
+        "character_id": 3,
+        "character_name": "Admin",
+        "character_level": 80,
+        "level": 80,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 0,
+        "donate_golds": 0,
+        "donate_tokens": 0,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "clan_id": 101,
+    "name": "Jounin Gakure",
+    "clan_name": "Jounin Gakure",
+    "tag": "JG",
+    "master_id": 9001,
+    "master_name": "[JG] Zowtoren",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 985400,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Jounin Gakure (JG) — Juara Bertahan Clan War! Gas FD sampai podium!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9001,
+        "character_name": "[JG] Zowtoren",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 171733,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9002,
+        "character_name": "Aldhof JG",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 170483,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9003,
+        "character_name": "JG | Katon_Master",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 169233,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9004,
+        "character_name": "[JG]_Shad0wKage",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 167983,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9005,
+        "character_name": "Rizky_JG_07",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 166733,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9006,
+        "character_name": "[JG]_NabilaChan",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 165483,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "clan_id": 102,
+    "name": "Zheninjas",
+    "clan_name": "Zheninjas",
+    "tag": "ZN™",
+    "master_id": 9007,
+    "master_name": "[ZN] Kyuubi_X",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 962150,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Zheninjas (ZN™) — Champion Season 3 & 4! Rival abadi papan atas!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9007,
+        "character_name": "[ZN] Kyuubi_X",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 167858,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9008,
+        "character_name": "ZN™ | Ryuuzaki",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 166608,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9009,
+        "character_name": "Dika_Zheninjas",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 165358,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9010,
+        "character_name": "[ZN]_Alucard99",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 164108,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9011,
+        "character_name": "Xiemi ZN™",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 162858,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9012,
+        "character_name": "ZN™_Kaguya98",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 161608,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "clan_id": 103,
+    "name": "Shad0w Ninja Clan",
+    "clan_name": "Shad0w Ninja Clan",
+    "tag": "SNC",
+    "master_id": 9013,
+    "master_name": "SNC | Shadow",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 948700,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Shad0w Ninja Clan (SNC) — Ultimate Champion S100 & S113!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9013,
+        "character_name": "SNC | Shadow",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 165617,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9014,
+        "character_name": "[SNC]_Kurogane",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 164367,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9015,
+        "character_name": "SNC_BimaSakti",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 163117,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9016,
+        "character_name": "Reza SNC",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 161867,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9017,
+        "character_name": "xX_SNC_Death_Xx",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 160617,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9018,
+        "character_name": "SNC | Ayumi_97",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 159367,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "clan_id": 104,
+    "name": "Ninjas Born To Fight",
+    "clan_name": "Ninjas Born To Fight",
+    "tag": "NBTF",
+    "master_id": 9019,
+    "master_name": "NBTF_Sabirin",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 931200,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Ninjas Born To Fight (NBTF) — Champion S116! No Mercy!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9019,
+        "character_name": "NBTF_Sabirin",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 162700,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9020,
+        "character_name": "[NBTF] Gilang_Kage",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 161450,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9021,
+        "character_name": "NBTF | Raikage01",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 160200,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9022,
+        "character_name": "Fajar_NBTF",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 158950,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9023,
+        "character_name": "[NBTF]_NoMercy",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 157700,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9024,
+        "character_name": "NBTF_SintaPro",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 156450,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "clan_id": 105,
+    "name": "Mahogakure",
+    "clan_name": "Mahogakure",
+    "tag": "MHG",
+    "master_id": 9025,
+    "master_name": "[MH] Sasuke_Uchiha",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 915800,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Mahogakure (MH/MHG) — First Champion Season 1 Legend!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9025,
+        "character_name": "[MH] Sasuke_Uchiha",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 160133,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9026,
+        "character_name": "Mahogakure_01",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 158883,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9027,
+        "character_name": "Bagas [MHG]",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 157633,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9028,
+        "character_name": "[MH]_Darkness",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 156383,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9029,
+        "character_name": "MHG | Shinobi_ID",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 155133,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9030,
+        "character_name": "[MHG]_RinaKawaii",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 153883,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "clan_id": 106,
+    "name": "Emblem Elite",
+    "clan_name": "Emblem Elite",
+    "tag": "EE",
+    "master_id": 9031,
+    "master_name": "[EE] Kazekage_Jr",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 899450,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Emblem Elite (EE) — Back-to-Back Champion Season 5 & 6!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9031,
+        "character_name": "[EE] Kazekage_Jr",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 157408,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9032,
+        "character_name": "EE | Hitokiri",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 156158,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9033,
+        "character_name": "Andri_Emblem",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 154908,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9034,
+        "character_name": "[EE]_SilverFang",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 153658,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9035,
+        "character_name": "EE_Yondaime",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 152408,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9036,
+        "character_name": "[EE]_HimeSama",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 151158,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "clan_id": 107,
+    "name": "NS Indonesia Clan",
+    "clan_name": "NS Indonesia Clan",
+    "tag": "NSIC",
+    "master_id": 9037,
+    "master_name": "[NSIC] Garuda_Ninja",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 887600,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "NS Indonesia Clan (NSIC) — Kebanggaan Shinobi Nusantara sejak S3!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9037,
+        "character_name": "[NSIC] Garuda_Ninja",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 155433,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9038,
+        "character_name": "NSIC | Putra_Indo",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 154183,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9039,
+        "character_name": "Bayu_NSIC",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 152933,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9040,
+        "character_name": "[NSIC]_Blaze45",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 151683,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9041,
+        "character_name": "NSIC_Nusantara",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 150433,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9042,
+        "character_name": "[NSIC]_DewiSakura",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 149183,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "clan_id": 108,
+    "name": "Pasukan Kamikaze",
+    "clan_name": "Pasukan Kamikaze",
+    "tag": "PK",
+    "master_id": 9043,
+    "master_name": "[PK] Kamikaze_Boy",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 874300,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Pasukan Kamikaze (PK) — Militan Final Day! Gas pol sampai habis!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9043,
+        "character_name": "[PK] Kamikaze_Boy",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 153217,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9044,
+        "character_name": "PK | Susanoo",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 151967,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9045,
+        "character_name": "Dimas_Kamikaze",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 150717,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9046,
+        "character_name": "[PK]_Bomber99",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 149467,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9047,
+        "character_name": "PK_ZeroCool",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 148217,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9048,
+        "character_name": "PK | Putri_99",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 146967,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "clan_id": 109,
+    "name": "Soul Of Legends",
+    "clan_name": "Soul Of Legends",
+    "tag": "SOL",
+    "master_id": 9049,
+    "master_name": "[SOL] Legend_X",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 861900,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Soul Of Legends (SOL) — Kinjutsu & Ultimate Weapon Elites!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9049,
+        "character_name": "[SOL] Legend_X",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 151150,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9050,
+        "character_name": "SOL | Kirito_Kun",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 149900,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9051,
+        "character_name": "Hendra_SOL",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 148650,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9052,
+        "character_name": "[SOL]_Phantom",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 147400,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9053,
+        "character_name": "SOL_ArchAngel",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 146150,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9054,
+        "character_name": "[SOL]_YukiCantik",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 144900,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "clan_id": 110,
+    "name": "Invicta Family",
+    "clan_name": "Invicta Family",
+    "tag": "IF",
+    "master_id": 9055,
+    "master_name": "[IF] Invicta_Boss",
+    "member_slots": 20,
+    "member_number": 6,
+    "reputation": 849500,
+    "gold": 50000000,
+    "token": 50000,
+    "announcement": "Invicta Family (IF/INV) — Solid sampai akhir musim Clan War!",
+    "new_request": 0,
+    "buildings": [
+      {
+        "id": 1,
+        "level": 3
+      },
+      {
+        "id": 2,
+        "level": 3
+      },
+      {
+        "id": 3,
+        "level": 3
+      },
+      {
+        "id": 4,
+        "level": 3
+      }
+    ],
+    "members": [
+      {
+        "character_id": 9055,
+        "character_name": "[IF] Invicta_Boss",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 149083,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 1
+      },
+      {
+        "character_id": 9056,
+        "character_name": "INV | Dragneel",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 147833,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9057,
+        "character_name": "Arif_INV",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 146583,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9058,
+        "character_name": "Tari_Invicta",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 145333,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9059,
+        "character_name": "[IF]_BloodMoon",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 144083,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      },
+      {
+        "character_id": 9060,
+        "character_name": "INV | Citra_Kage",
+        "character_level": 100,
+        "level": 100,
+        "stamina": 100,
+        "max_stamina": 100,
+        "reputation": 142833,
+        "donate_golds": 5000000,
+        "donate_tokens": 5000,
+        "role": 0
+      }
+    ]
+  }
+]

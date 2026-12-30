@@ -1,0 +1,354 @@
+{
+  "timezone": "Asia/Jakarta (WIB / UTC+7)",
+  "updatedAt": "2026-12-30 20:26:51 WIB",
+  "hourly": {
+    "intervalHours": 4,
+    "count": 5,
+    "lastBlock4h": 124907,
+    "claimed": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "dailyLogin": {
+    "day": 1,
+    "lastDateWib": "2026-12-30",
+    "claimedDates": [],
+    "claimedToday": false,
+    "rewards": [
+      {
+        "day": 1,
+        "items": [
+          "token_500",
+          "gold_350000"
+        ],
+        "label": "Day 1: 500 Token + 350k Gold"
+      },
+      {
+        "day": 2,
+        "items": [
+          "wpn_9001",
+          "token_300"
+        ],
+        "label": "Day 2: SW Weapon + 300 Token"
+      },
+      {
+        "day": 3,
+        "items": [
+          "back_9001",
+          "gold_500000"
+        ],
+        "label": "Day 3: SW Back Item + 500k Gold"
+      },
+      {
+        "day": 4,
+        "items": [
+          "skill_966",
+          "token_500"
+        ],
+        "label": "Day 4: OP Kinjutsu + 500 Token"
+      },
+      {
+        "day": 5,
+        "items": [
+          "pet_65",
+          "token_1500"
+        ],
+        "label": "Day 5: Kyubi Pet + 1500 Token"
+      }
+    ]
+  },
+  "wishingTree": {
+    "resetHours": 1,
+    "lastBlock1h": -1,
+    "wishesThisHour": 0,
+    "maxPerHour": 1,
+    "totalWishes": 0,
+    "lastReward": ""
+  },
+  "clanSeason": {
+    "season": 1,
+    "resetDayOfMonth": 25,
+    "currentCycleKey": "S01",
+    "lastRepGrowDateWib": "2026-12-30",
+    "history": [],
+    "schedule": [
+      {
+        "season": 1,
+        "label": "Season 01",
+        "startWib": "2026-12-30 00:00:00 WIB",
+        "endWib": "2027-01-24 00:00:00 WIB",
+        "startUtcMs": 1798563600000,
+        "endUtcMs": 1800723600000,
+        "durationDays": 25
+      },
+      {
+        "season": 2,
+        "label": "Season 02",
+        "startWib": "2027-01-24 00:00:00 WIB",
+        "endWib": "2027-02-18 00:00:00 WIB",
+        "startUtcMs": 1800723600000,
+        "endUtcMs": 1802883600000,
+        "durationDays": 25
+      },
+      {
+        "season": 3,
+        "label": "Season 03",
+        "startWib": "2027-02-18 00:00:00 WIB",
+        "endWib": "2027-03-15 00:00:00 WIB",
+        "startUtcMs": 1802883600000,
+        "endUtcMs": 1805043600000,
+        "durationDays": 25
+      },
+      {
+        "season": 4,
+        "label": "Season 04",
+        "startWib": "2027-03-15 00:00:00 WIB",
+        "endWib": "2027-04-09 00:00:00 WIB",
+        "startUtcMs": 1805043600000,
+        "endUtcMs": 1807203600000,
+        "durationDays": 25
+      },
+      {
+        "season": 5,
+        "label": "Season 05",
+        "startWib": "2027-04-09 00:00:00 WIB",
+        "endWib": "2027-05-04 00:00:00 WIB",
+        "startUtcMs": 1807203600000,
+        "endUtcMs": 1809363600000,
+        "durationDays": 25
+      },
+      {
+        "season": 6,
+        "label": "Season 06",
+        "startWib": "2027-05-04 00:00:00 WIB",
+        "endWib": "2027-05-29 00:00:00 WIB",
+        "startUtcMs": 1809363600000,
+        "endUtcMs": 1811523600000,
+        "durationDays": 25
+      },
+      {
+        "season": 7,
+        "label": "Season 07",
+        "startWib": "2027-05-29 00:00:00 WIB",
+        "endWib": "2027-06-23 00:00:00 WIB",
+        "startUtcMs": 1811523600000,
+        "endUtcMs": 1813683600000,
+        "durationDays": 25
+      },
+      {
+        "season": 8,
+        "label": "Season 08",
+        "startWib": "2027-06-23 00:00:00 WIB",
+        "endWib": "2027-07-18 00:00:00 WIB",
+        "startUtcMs": 1813683600000,
+        "endUtcMs": 1815843600000,
+        "durationDays": 25
+      },
+      {
+        "season": 9,
+        "label": "Season 09",
+        "startWib": "2027-07-18 00:00:00 WIB",
+        "endWib": "2027-08-12 00:00:00 WIB",
+        "startUtcMs": 1815843600000,
+        "endUtcMs": 1818003600000,
+        "durationDays": 25
+      },
+      {
+        "season": 10,
+        "label": "Season 10",
+        "startWib": "2027-08-12 00:00:00 WIB",
+        "endWib": "2027-09-06 00:00:00 WIB",
+        "startUtcMs": 1818003600000,
+        "endUtcMs": 1820163600000,
+        "durationDays": 25
+      },
+      {
+        "season": 11,
+        "label": "Season 11",
+        "startWib": "2027-09-06 00:00:00 WIB",
+        "endWib": "2027-10-01 00:00:00 WIB",
+        "startUtcMs": 1820163600000,
+        "endUtcMs": 1822323600000,
+        "durationDays": 25
+      },
+      {
+        "season": 12,
+        "label": "Season 12",
+        "startWib": "2027-10-01 00:00:00 WIB",
+        "endWib": "2027-10-26 00:00:00 WIB",
+        "startUtcMs": 1822323600000,
+        "endUtcMs": 1824483600000,
+        "durationDays": 25
+      },
+      {
+        "season": 13,
+        "label": "Season 13",
+        "startWib": "2027-10-26 00:00:00 WIB",
+        "endWib": "2027-11-20 00:00:00 WIB",
+        "startUtcMs": 1824483600000,
+        "endUtcMs": 1826643600000,
+        "durationDays": 25
+      },
+      {
+        "season": 14,
+        "label": "Season 14",
+        "startWib": "2027-11-20 00:00:00 WIB",
+        "endWib": "2027-12-15 00:00:00 WIB",
+        "startUtcMs": 1826643600000,
+        "endUtcMs": 1828803600000,
+        "durationDays": 25
+      },
+      {
+        "season": 15,
+        "label": "Season 15",
+        "startWib": "2027-12-15 00:00:00 WIB",
+        "endWib": "2028-01-09 00:00:00 WIB",
+        "startUtcMs": 1828803600000,
+        "endUtcMs": 1830963600000,
+        "durationDays": 25
+      },
+      {
+        "season": 16,
+        "label": "Season 16",
+        "startWib": "2028-01-09 00:00:00 WIB",
+        "endWib": "2028-02-03 00:00:00 WIB",
+        "startUtcMs": 1830963600000,
+        "endUtcMs": 1833123600000,
+        "durationDays": 25
+      },
+      {
+        "season": 17,
+        "label": "Season 17",
+        "startWib": "2028-02-03 00:00:00 WIB",
+        "endWib": "2028-02-28 00:00:00 WIB",
+        "startUtcMs": 1833123600000,
+        "endUtcMs": 1835283600000,
+        "durationDays": 25
+      },
+      {
+        "season": 18,
+        "label": "Season 18",
+        "startWib": "2028-02-28 00:00:00 WIB",
+        "endWib": "2028-03-24 00:00:00 WIB",
+        "startUtcMs": 1835283600000,
+        "endUtcMs": 1837443600000,
+        "durationDays": 25
+      },
+      {
+        "season": 19,
+        "label": "Season 19",
+        "startWib": "2028-03-24 00:00:00 WIB",
+        "endWib": "2028-04-18 00:00:00 WIB",
+        "startUtcMs": 1837443600000,
+        "endUtcMs": 1839603600000,
+        "durationDays": 25
+      },
+      {
+        "season": 20,
+        "label": "Season 20",
+        "startWib": "2028-04-18 00:00:00 WIB",
+        "endWib": "2028-05-13 00:00:00 WIB",
+        "startUtcMs": 1839603600000,
+        "endUtcMs": 1841763600000,
+        "durationDays": 25
+      },
+      {
+        "season": 21,
+        "label": "Season 21",
+        "startWib": "2028-05-13 00:00:00 WIB",
+        "endWib": "2028-06-07 00:00:00 WIB",
+        "startUtcMs": 1841763600000,
+        "endUtcMs": 1843923600000,
+        "durationDays": 25
+      },
+      {
+        "season": 22,
+        "label": "Season 22",
+        "startWib": "2028-06-07 00:00:00 WIB",
+        "endWib": "2028-07-02 00:00:00 WIB",
+        "startUtcMs": 1843923600000,
+        "endUtcMs": 1846083600000,
+        "durationDays": 25
+      },
+      {
+        "season": 23,
+        "label": "Season 23",
+        "startWib": "2028-07-02 00:00:00 WIB",
+        "endWib": "2028-07-27 00:00:00 WIB",
+        "startUtcMs": 1846083600000,
+        "endUtcMs": 1848243600000,
+        "durationDays": 25
+      },
+      {
+        "season": 24,
+        "label": "Season 24",
+        "startWib": "2028-07-27 00:00:00 WIB",
+        "endWib": "2028-08-21 00:00:00 WIB",
+        "startUtcMs": 1848243600000,
+        "endUtcMs": 1850403600000,
+        "durationDays": 25
+      },
+      {
+        "season": 25,
+        "label": "Season 25",
+        "startWib": "2028-08-21 00:00:00 WIB",
+        "endWib": "2028-09-15 00:00:00 WIB",
+        "startUtcMs": 1850403600000,
+        "endUtcMs": 1852563600000,
+        "durationDays": 25
+      },
+      {
+        "season": 26,
+        "label": "Season 26",
+        "startWib": "2028-09-15 00:00:00 WIB",
+        "endWib": "2028-10-10 00:00:00 WIB",
+        "startUtcMs": 1852563600000,
+        "endUtcMs": 1854723600000,
+        "durationDays": 25
+      },
+      {
+        "season": 27,
+        "label": "Season 27",
+        "startWib": "2028-10-10 00:00:00 WIB",
+        "endWib": "2028-11-04 00:00:00 WIB",
+        "startUtcMs": 1854723600000,
+        "endUtcMs": 1856883600000,
+        "durationDays": 25
+      },
+      {
+        "season": 28,
+        "label": "Season 28",
+        "startWib": "2028-11-04 00:00:00 WIB",
+        "endWib": "2028-11-29 00:00:00 WIB",
+        "startUtcMs": 1856883600000,
+        "endUtcMs": 1859043600000,
+        "durationDays": 25
+      },
+      {
+        "season": 29,
+        "label": "Season 29",
+        "startWib": "2028-11-29 00:00:00 WIB",
+        "endWib": "2028-12-24 00:00:00 WIB",
+        "startUtcMs": 1859043600000,
+        "endUtcMs": 1861203600000,
+        "durationDays": 25
+      },
+      {
+        "season": 30,
+        "label": "Season 30",
+        "startWib": "2028-12-24 00:00:00 WIB",
+        "endWib": "2029-01-18 00:00:00 WIB",
+        "startUtcMs": 1861203600000,
+        "endUtcMs": 1863363600000,
+        "durationDays": 25
+      }
+    ],
+    "durationDays": 25,
+    "epochWib": "2026-12-30 00:00:00 WIB"
+  }
+}

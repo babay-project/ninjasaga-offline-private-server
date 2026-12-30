@@ -1,0 +1,3210 @@
+{
+  "PET": {
+    "pet246": {
+      "id": "246",
+      "name": "Void Shinigami",
+      "description": "Void Shinigami — Exclusive Ninja Pet",
+      "swfName": "pet_177",
+      "clsName": "Pet_177",
+      "type": 1,
+      "attack_rate": 1,
+      "defend_rate": 1,
+      "support_rate": 1,
+      "gold": 45000,
+      "token": 0,
+      "premium": false,
+      "vendor": true,
+      "ep_max": 0,
+      "attribute_type": "water",
+      "trainskill_token": [
+        0,
+        50,
+        80,
+        100,
+        150,
+        200
+      ],
+      "trainskill_gold": [
+        10000,
+        10000,
+        20000,
+        30000,
+        40000,
+        50000
+      ],
+      "trainskill_material": [
+        {
+          "item634": 0,
+          "item635": 0
+        },
+        {
+          "item634": 0,
+          "item635": 0
+        },
+        {
+          "item634": 0,
+          "item635": 0
+        },
+        {
+          "item634": 2,
+          "item635": 2
+        },
+        {
+          "item634": 5,
+          "item635": 5
+        },
+        {
+          "item634": 10,
+          "item635": 10
+        }
+      ],
+      "trainskill_magatama": [
+        {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        {
+          "1": 5,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        {
+          "1": 6,
+          "2": 4,
+          "3": 2,
+          "4": 0,
+          "5": 0
+        },
+        {
+          "1": 10,
+          "2": 8,
+          "3": 6,
+          "4": 4,
+          "5": 2
+        }
+      ],
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "expiry_token": 0,
+      "update_group": "",
+      "update_token": 0,
+      "update_gold": 0,
+      "update_material": {
+        "material": ""
+      },
+      "combine_lv": 0,
+      "combine_maturity": 0,
+      "combine_requirement": "",
+      "combine_group": "",
+      "skill": [
+        {
+          "level": 1,
+          "damageBonus": 1,
+          "cooldown": 0,
+          "target": "",
+          "name": "Basic Attack",
+          "description": "<b>Basic Attack</b><br>Pet's basic attack.",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "melee1",
+          "hasDamage": true,
+          "skill_cp": 0,
+          "effect": [
+            {
+              "type": "no effect"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "damageBonus": 1,
+          "cooldown": 8,
+          "target": "",
+          "name": "Vacuum Shoot",
+          "description": "<b>Vacuum Shoot</b><br>Bleeding effect occur which will increase 20% extra damage (2 turn)",
+          "action": "attack",
+          "animation": "attack_02",
+          "posType": "melee1",
+          "hasDamage": true,
+          "skill_cp": 0,
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 3,
+              "amount": 20
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "damageBonus": 1,
+          "cooldown": 7,
+          "target": "",
+          "name": "Diving Header Attack",
+          "description": "<b>Diving Header Attack</b><br>Stun target (1 turn).",
+          "action": "attack",
+          "animation": "attack_03",
+          "posType": "melee1",
+          "hasDamage": true,
+          "skill_cp": 0,
+          "effect": [
+            {
+              "type": "stun",
+              "duration": 2
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "damageBonus": 1,
+          "cooldown": 10,
+          "target": "",
+          "name": "Lightning Long Shot",
+          "description": "<b>Lightning Long Shot</b><br>To blinds the target for 2 turns (30% accuracy reduction).",
+          "action": "attack",
+          "animation": "attack_04",
+          "posType": "melee1",
+          "hasDamage": true,
+          "skill_cp": 0,
+          "effect": [
+            {
+              "type": "blind",
+              "duration": 3,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "level": 20,
+          "damageBonus": 0,
+          "cooldown": 8,
+          "target": "master",
+          "name": "Musical Whistle",
+          "description": "<b>Musical Whistle</b><br>Increase master's all attack damage, critical chance & accuracy by 25% (2 turns)",
+          "action": "special",
+          "animation": "attack_05",
+          "posType": "melee1",
+          "hasDamage": false,
+          "skill_cp": 0,
+          "effect": [
+            {
+              "type": "pet_lightning",
+              "duration": 3,
+              "amount": 25
+            }
+          ]
+        },
+        {
+          "level": 25,
+          "damageBonus": 1,
+          "cooldown": 12,
+          "target": "",
+          "name": "Blind Spot Corner Ball",
+          "description": "<b>Blind Spot Corner Ball</b><br>Inflicts internal injury status for 2 turns.",
+          "action": "attack",
+          "animation": "attack_06",
+          "posType": "melee1",
+          "hasDamage": true,
+          "skill_cp": 0,
+          "effect": [
+            {
+              "type": "battle_internal_injury",
+              "duration": 3
+            }
+          ]
+        }
+      ],
+      "hash": "70a62a9e978d45eb60d4dd3082df1f5f46333e10"
+    }
+  },
+  "WEAPON": {
+    "wpn1813": {
+      "id": "wpn1813",
+      "name": "Zenshin Relic #1813",
+      "gold": 0,
+      "crystal": 600,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": false,
+      "damage": 600,
+      "rarity": 1,
+      "swfName": "wpn_1813",
+      "description": "Zenshin Relic #1813 (Project Zenshin Exclusive Weapon)",
+      "level": 1,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": true,
+      "animation": "attack_10",
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "effect": [
+        {
+          "type": "add_dodge_reduction",
+          "duration": 0,
+          "amount": 17,
+          "chance": 0,
+          "hash": "521f93af65c1830d9b98c14e10be7dbe8cc8a28e"
+        },
+        {
+          "type": "attacker_damage_bonus",
+          "duration": 2,
+          "amount": 15,
+          "chance": 100,
+          "hash": "805e5bb290118368db8be4807b6f1fe2b853eadb"
+        },
+        {
+          "type": "reduce_damage_bonus_present",
+          "duration": 0,
+          "amount": 5,
+          "chance": 100,
+          "hash": "4e9d780ccee563f5bd211b8cc7c13b68c9d2b78b"
+        }
+      ],
+      "extra_effect": null,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "",
+      "hash": "5f712ffac7f6d7948ceac270ce538898ef4a1bb8"
+    },
+    "wpn793": {
+      "id": "wpn793",
+      "name": "S13 Hidden Katana Yoakeng | wpn_793",
+      "gold": 0,
+      "crystal": 1000,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": false,
+      "damage": 3600,
+      "rarity": 6,
+      "swfName": "wpn_793",
+      "description": "Increase 150% accuracy.<br>Increase all attack damage by 100%. & Drain HP 20%, Agility +10, Add HP +500 Every Turn. Prikitieww",
+      "level": 60,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": false,
+      "animation": "attack_06",
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "effect": [
+        {
+          "type": "add_damage_bonus",
+          "duration": 0,
+          "amount": 100,
+          "chance": 100,
+          "hash": "b4027cbbc1d99a1764f12872ac202ae38f616240"
+        },
+        {
+          "type": "add_dodge_reduction",
+          "duration": 0,
+          "amount": 150,
+          "chance": 100,
+          "hash": "171e93185b268aaec7af7c5645453eee8b9c2c10"
+        },
+        {
+          "type": "drain_hp_weapon",
+          "amount": 20,
+          "chance": 100,
+          "duration": 0
+        },
+        {
+          "type": "effect_agility",
+          "amount": 10,
+          "chance": 100,
+          "duration": 0
+        },
+        {
+          "type": "add_hp_amount",
+          "amount": 500,
+          "chance": 100,
+          "duration": 0
+        }
+      ],
+      "extra_effect": null,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "",
+      "hash": "91a7d893306533a153e47d1e6568c108f5957cc0"
+    },
+    "wpn1": {
+      "id": "wpn1",
+      "name": "Kunai | wpn_1",
+      "gold": 70,
+      "crystal": 0,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": true,
+      "damage": 7,
+      "rarity": 1,
+      "swfName": "wpn_01",
+      "description": "A sturdy basic kunai given by Shin in first mission.",
+      "level": 1,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": true,
+      "animation": "attack_01",
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "effect": [],
+      "extra_effect": null,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "",
+      "hash": "27972257632839414a3495b292a93c196eaa0f1a"
+    },
+    "wpn8127": {
+      "id": "wpn8127",
+      "name": "S25 Crew: Blue Flame Axe",
+      "gold": 250000,
+      "crystal": 1000,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": false,
+      "damage": 550,
+      "rarity": 1,
+      "swfName": "wpn_8127",
+      "description": "Increases accuracy by 45%. Kill target instantly when target HP is less than 20%.",
+      "level": 80,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": true,
+      "animation": "attack_06",
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "effect": [
+        {
+          "type": "add_dodge_reduction",
+          "duration": 0,
+          "amount": 17,
+          "chance": 0,
+          "hash": "521f93af65c1830d9b98c14e10be7dbe8cc8a28e"
+        },
+        {
+          "type": "attacker_damage_bonus",
+          "duration": 2,
+          "amount": 15,
+          "chance": 100,
+          "hash": "805e5bb290118368db8be4807b6f1fe2b853eadb"
+        },
+        {
+          "type": "reduce_damage_bonus_present",
+          "duration": 0,
+          "amount": 5,
+          "chance": 100,
+          "hash": "4e9d780ccee563f5bd211b8cc7c13b68c9d2b78b"
+        }
+      ],
+      "extra_effect": null,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "",
+      "hash": "5f712ffac7f6d7948ceac270ce538898ef4a1bb8",
+      "token": 400
+    },
+    "wpn8107": {
+      "id": "wpn8107",
+      "name": "S21 Crew: True Dragon Dagger",
+      "gold": 200000,
+      "crystal": 1000,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": false,
+      "damage": 570,
+      "rarity": 5,
+      "swfName": "wpn_8107",
+      "description": "S21 Crew Reward: Increases accuracy by 40% and purify chance by 9%. Has a 30% chance to inflict 'Freeze' on each weapon attack. Frozen targets cannot move and take 80% less damage for 2 turns.",
+      "level": 85,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": true,
+      "animation": "attack_06",
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "effect": [
+        {
+          "type": "add_dodge_reduction",
+          "duration": 0,
+          "amount": 38,
+          "chance": 100,
+          "hash": "d0460435bc1d13e2345b756ec11aa32c1330fedb"
+        },
+        {
+          "type": "defender_bundle",
+          "duration": 2,
+          "amount": 0,
+          "chance": 12,
+          "hash": "e1586f9c96437dfe75e440b461aa8757d92f2bf8"
+        },
+        {
+          "type": "defender_burning",
+          "duration": 3,
+          "amount": 4,
+          "chance": 100,
+          "hash": "2de0035ff59110c67725126bbb7748d4d810128c"
+        }
+      ],
+      "extra_effect": null,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "35",
+      "hash": "a552259b1221fe0edff603521abfa4ec9c9e1e40",
+      "token": 350
+    },
+    "wpn9081": {
+      "id": "wpn9081",
+      "name": "Golden Banana Peel",
+      "gold": 0,
+      "crystal": 350,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": true,
+      "damage": 520,
+      "rarity": 5,
+      "swfName": "wpn_9081",
+      "description": "Increases accuracy by 38%. Increases Max HP by 1200. Reflects 14% incoming damage. 15% chance to reduce skill cooldowns by 1 turn!",
+      "level": 50,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": true,
+      "animation": "attack_06",
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "effect": [
+        {
+          "type": "add_dodge_reduction",
+          "duration": 0,
+          "amount": 38,
+          "chance": 100,
+          "hash": "95c00c54897d1d3cfbcc264ec0e6b93631c99253"
+        },
+        {
+          "type": "effect_max_hp",
+          "duration": 0,
+          "amount": 1200,
+          "chance": 100,
+          "hash": "f6e85ef19c38b723902f51ef6bef3227bc944c84"
+        },
+        {
+          "type": "add_feedback_chance",
+          "duration": 0,
+          "amount": 14,
+          "chance": 100,
+          "hash": "4cfdbaf0b3ab985f291b7857cf1a528099225c7d"
+        },
+        {
+          "type": "rewind",
+          "duration": 2,
+          "amount": 1,
+          "chance": 15,
+          "hash": "14556accd4c0ef195bcc6388ab5c8b4d51a6e644"
+        }
+      ],
+      "extra_effect": null,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "",
+      "hash": "0139b60d0e716ea94d3eee3828e930652e4a55dd"
+    }
+  },
+  "BACK_ITEM": {
+    "back266": {
+      "id": "back266",
+      "name": "2011 Carnival Jiegu",
+      "gold": 0,
+      "crystal": -6384,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": true,
+      "damage": 0,
+      "rarity": 5,
+      "swfName": "back_266",
+      "description": "Ninja Saga 2nd Anniversary Carnival! Each turn recover 500 HP and 500 CP.",
+      "level": 1,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": false,
+      "animation": "",
+      "effect": [
+        {
+          "type": "add_hp_amount",
+          "duration": 0,
+          "amount": 500,
+          "chance": 100,
+          "hit_num": 0,
+          "hash": "25a169ecfa99d0a7a0eb47e948e8c0b8002ca018"
+        },
+        {
+          "type": "add_cp_amount",
+          "duration": 0,
+          "amount": 500,
+          "chance": 100,
+          "hit_num": 0,
+          "hash": "25a169ecfa99d0a7a0eb47e948e8c0b8002ca018"
+        }
+      ],
+      "extra_effect": null,
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "relate_set": "",
+      "hash": "d8b9e04d3f500b2529fc077f001aa9c866d1a7be"
+    },
+    "back9090": {
+      "id": "back9090",
+      "name": "Blighted Stag Skull",
+      "gold": 0,
+      "crystal": 350,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "sellable": true,
+      "damage": 0,
+      "rarity": 5,
+      "swfName": "back_9090",
+      "description": "Recovers 6% HP and 6% CP each turn. 15% chance to bind attackers for 2 turns. 12% chance to reduce skill cooldowns by 1 turn.",
+      "level": 80,
+      "premium": false,
+      "agility": 0,
+      "dodge": 0,
+      "critical": 0,
+      "vendor": true,
+      "animation": "",
+      "effect": [
+        {
+          "type": "add_hp_amount_present",
+          "duration": 0,
+          "amount": 6,
+          "chance": 100,
+          "hit_num": 0,
+          "hash": "bb104fde8ca9f352e503c6db433007709fb5c21d"
+        },
+        {
+          "type": "attacker_restore_cp_present",
+          "duration": 0,
+          "amount": 6,
+          "chance": 100,
+          "hit_num": 0,
+          "hash": "b96e15036fdad4edba6f776c859e38ece679cc49"
+        },
+        {
+          "type": "attacker_bundle",
+          "duration": 2,
+          "amount": 0,
+          "chance": 15,
+          "hit_num": 0,
+          "hash": "a22cc1bf71685e8b1fa49bbd0f9f9866c396406c"
+        },
+        {
+          "type": "rewind",
+          "duration": 2,
+          "amount": 1,
+          "chance": 12,
+          "hit_num": 0,
+          "hash": "0d22b4c620bf2a67ee341c2441ee4bb97adb876b"
+        }
+      ],
+      "extra_effect": null,
+      "expiry_hour": 0,
+      "expiry_group_id": 0,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "relate_set": "",
+      "hash": "9b0234053b65455a5b4f67113cb14fbcfacbef3e"
+    }
+  },
+  "ENEMY": {
+    "enemy501": {
+      "id": "enemy501",
+      "name": "Minotaur",
+      "description": "Minotaur's Head, Minotaur's Right Arm, Minotaur's Left Arm",
+      "swfName": "ene_501",
+      "clsName": "Ene_501",
+      "level": 80,
+      "level_lock": true,
+      "minLevel": 80,
+      "maxLevel": 80,
+      "randomBattle": false,
+      "gold": 300000,
+      "xp": 600000,
+      "type": 2,
+      "material": "",
+      "development": 0,
+      "limb": 0,
+      "max_hp": [
+        {
+          "x": 250000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "max_cp": [
+        {
+          "x": 250000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "speed": [
+        {
+          "x": 185,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "fire": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "water": [
+        {
+          "x": 0,
+          "y": 0.9,
+          "z": 0
+        }
+      ],
+      "wind": [
+        {
+          "x": 0,
+          "y": 0.4,
+          "z": 0
+        }
+      ],
+      "earth": [
+        {
+          "x": 0,
+          "y": 0.4,
+          "z": 0
+        }
+      ],
+      "lightning": [
+        {
+          "x": 0,
+          "y": 0.15,
+          "z": 0
+        }
+      ],
+      "skill": [
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Laser Eyes",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 850,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 2,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 5,
+          "target": "all",
+          "description": "Intimidating Roar",
+          "action": "attack",
+          "animation": "attack_02",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 910,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "clear_buff_no_random"
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 7,
+          "target": "all",
+          "description": "Red Devil Flame",
+          "action": "attack",
+          "animation": "attack_03",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 970,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_burn",
+              "duration": 3,
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 2,
+          "cooldown": 9,
+          "target": "all",
+          "description": "Blue Devil Flame",
+          "action": "attack",
+          "animation": "attack_04",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1030,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_cp",
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.6,
+          "priority": 1,
+          "cooldown": 8,
+          "target": "self",
+          "description": "Rune Recover",
+          "action": "special",
+          "animation": "attack_05",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_heal",
+              "duration": 4,
+              "amount": 20
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 6,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Poke",
+          "action": "attack",
+          "animation": "attack_12",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1150,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.9,
+          "priority": 5,
+          "cooldown": 7,
+          "target": "all",
+          "description": "Great Punch",
+          "action": "attack",
+          "animation": "attack_13",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1210,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 4,
+          "cooldown": 8,
+          "target": "all",
+          "description": "Bombardment",
+          "action": "attack",
+          "animation": "attack_14",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1270,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_burn",
+              "duration": 2,
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 15,
+          "target": "self",
+          "description": "Magic Boost",
+          "action": "special",
+          "animation": "attack_15",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "accurate",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.7,
+          "priority": 2,
+          "cooldown": 15,
+          "target": "self",
+          "description": "Angry Inflammation",
+          "action": "special",
+          "animation": "attack_16",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bunny_frenzy",
+              "duration": 3
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.5,
+          "priority": 1,
+          "cooldown": 12,
+          "target": "all",
+          "description": "Falling Meteorite",
+          "action": "attack",
+          "animation": "attack_17",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1450,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "stun",
+              "duration": 3
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 6,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Poke",
+          "action": "attack",
+          "animation": "attack_06",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1510,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.9,
+          "priority": 5,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Crush",
+          "action": "attack",
+          "animation": "attack_07",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1570,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "fear_weaken",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 4,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Dark Jade",
+          "action": "attack",
+          "animation": "attack_08",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1630,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "chaos",
+              "duration": 2,
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Illusory Beads",
+          "action": "attack",
+          "animation": "attack_09",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1690,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "blind",
+              "duration": 3,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.7,
+          "priority": 2,
+          "cooldown": 15,
+          "target": "self",
+          "description": "Golden Statue",
+          "action": "special",
+          "animation": "attack_10",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "guard",
+              "duration": 4
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.5,
+          "priority": 1,
+          "cooldown": 15,
+          "target": "self",
+          "description": "Clean Beards",
+          "action": "special",
+          "animation": "attack_11",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "purify",
+              "duration": 3
+            }
+          ]
+        }
+      ],
+      "hash": "ad65f5a15a7a964ca2f14e3de7da3d423a0b0878"
+    },
+    "enemy533": {
+      "id": "enemy533",
+      "name": "Cerberus",
+      "description": "Cerberus's Head, Cerberus's Right Hand, Cerberus's Left Hand",
+      "swfName": "ene_533",
+      "clsName": "Ene_533",
+      "level": 85,
+      "level_lock": true,
+      "minLevel": 85,
+      "maxLevel": 85,
+      "randomBattle": false,
+      "gold": 350000,
+      "xp": 750000,
+      "type": 2,
+      "material": "",
+      "development": 0,
+      "limb": 0,
+      "max_hp": [
+        {
+          "x": 300000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "max_cp": [
+        {
+          "x": 300000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "speed": [
+        {
+          "x": 195,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "fire": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "water": [
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      ],
+      "wind": [
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": 0
+        }
+      ],
+      "earth": [
+        {
+          "x": 0,
+          "y": 0.4,
+          "z": 0
+        }
+      ],
+      "lightning": [
+        {
+          "x": 0,
+          "y": 0.2,
+          "z": 0
+        }
+      ],
+      "skill": [
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Triple Flame",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 950,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_burn",
+              "duration": 3,
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Hell Bomb",
+          "action": "attack",
+          "animation": "attack_02",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1010,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 15,
+          "target": "self",
+          "description": "Inferno Burning",
+          "action": "special",
+          "animation": "attack_03",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_heal",
+              "duration": 3,
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.7,
+          "priority": 2,
+          "cooldown": 12,
+          "target": "all",
+          "description": "Beast Eyes",
+          "action": "attack",
+          "animation": "attack_04",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1130,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "chaos",
+              "duration": 2
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.6,
+          "priority": 1,
+          "cooldown": 8,
+          "target": "all",
+          "description": "Giant Bite",
+          "action": "attack",
+          "animation": "attack_05",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1190,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_cp",
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Crack",
+          "action": "attack",
+          "animation": "attack_11",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1250,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 7,
+          "target": "all",
+          "description": "Blood Claws",
+          "action": "attack",
+          "animation": "attack_12",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1310,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 8,
+          "target": "all",
+          "description": "Smoke Struck",
+          "action": "attack",
+          "animation": "attack_13",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1370,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "blind",
+              "duration": 3,
+              "amount": 70
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.6,
+          "priority": 2,
+          "cooldown": 15,
+          "target": "self",
+          "description": "Insight",
+          "action": "special",
+          "animation": "attack_14",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "accurate",
+              "duration": 11,
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.5,
+          "priority": 1,
+          "cooldown": 13,
+          "target": "all",
+          "description": "Field of Bone",
+          "action": "attack",
+          "animation": "attack_15",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1490,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bundle",
+              "duration": 8
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Rockfall",
+          "action": "attack",
+          "animation": "attack_06",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1550,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "stun_random",
+              "duration": 2,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 7,
+          "target": "all",
+          "description": "Blood Claws",
+          "action": "attack",
+          "animation": "attack_07",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1610,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Venom Struck",
+          "action": "attack",
+          "animation": "attack_08",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1670,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "poison",
+              "duration": 4,
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.6,
+          "priority": 2,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Scanning",
+          "action": "attack",
+          "animation": "attack_09",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1730,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "dodge_reduction",
+              "duration": 11,
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.5,
+          "priority": 1,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Dark Chain",
+          "action": "attack",
+          "animation": "attack_10",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1790,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "soul_chain_bundle",
+              "duration": 11,
+              "amount": 300
+            }
+          ]
+        }
+      ],
+      "hash": "eccff2123fc8176d19e778221d40d6fed35c03bb"
+    },
+    "enemy546": {
+      "id": "enemy546",
+      "name": "Griffin",
+      "description": "Griffin's Head, Griffin's Right Hand, Griffin's Left Hand",
+      "swfName": "ene_546",
+      "clsName": "Ene_546",
+      "level": 90,
+      "level_lock": true,
+      "minLevel": 90,
+      "maxLevel": 90,
+      "randomBattle": false,
+      "gold": 400000,
+      "xp": 900000,
+      "type": 2,
+      "material": "",
+      "development": 0,
+      "limb": 0,
+      "max_hp": [
+        {
+          "x": 350000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "max_cp": [
+        {
+          "x": 350000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "speed": [
+        {
+          "x": 205,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "fire": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "water": [
+        {
+          "x": 0,
+          "y": 1.1,
+          "z": 0
+        }
+      ],
+      "wind": [
+        {
+          "x": 0,
+          "y": 1.1,
+          "z": 0
+        }
+      ],
+      "earth": [
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": 0
+        }
+      ],
+      "lightning": [
+        {
+          "x": 0,
+          "y": 0.4,
+          "z": 0
+        }
+      ],
+      "skill": [
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Triple Whirlwind",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1100,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "clear_buff_no_random"
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.9,
+          "priority": 4,
+          "cooldown": 9,
+          "target": "self",
+          "description": "Thunder Armor",
+          "action": "special",
+          "animation": "attack_02",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "thunderstorm_mode",
+              "duration": 5,
+              "amount": 70
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 8,
+          "target": "all",
+          "description": "Thunderbolt",
+          "action": "attack",
+          "animation": "attack_03",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1220,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "blind",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.75,
+          "priority": 2,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Hurricane Jet",
+          "action": "attack",
+          "animation": "attack_04",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1280,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "reduce_defender_agility",
+              "duration": 3,
+              "amount": 80
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.7,
+          "priority": 1,
+          "cooldown": 11,
+          "target": "self",
+          "description": "Blast Advent",
+          "action": "special",
+          "animation": "attack_05",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "dodge_bonus",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Blood Marks",
+          "action": "attack",
+          "animation": "attack_11",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1400,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 4,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Wind Slash",
+          "action": "attack",
+          "animation": "attack_12",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1460,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_cp",
+              "amount": 80
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 8,
+          "target": "self",
+          "description": "Wind Wall",
+          "action": "special",
+          "animation": "attack_13",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "guard",
+              "duration": 4
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.7,
+          "priority": 2,
+          "cooldown": 12,
+          "target": "all",
+          "description": "Electric bomb",
+          "action": "attack",
+          "animation": "attack_14",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1580,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "dismantle",
+              "duration": 6
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.65,
+          "priority": 1,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Twin Twisters",
+          "action": "attack",
+          "animation": "attack_15",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1640,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bundle",
+              "duration": 8
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Blood Marks",
+          "action": "attack",
+          "animation": "attack_06",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1700,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 4,
+          "cooldown": 7,
+          "target": "self",
+          "description": "The Wind of Ground",
+          "action": "special",
+          "animation": "attack_07",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_heal",
+              "duration": 3,
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.95,
+          "priority": 3,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Rune Feather",
+          "action": "attack",
+          "animation": "attack_08",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1820,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bundle",
+              "duration": 3
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.95,
+          "priority": 2,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Staggered Claws",
+          "action": "attack",
+          "animation": "attack_09",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1880,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 3,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.65,
+          "priority": 1,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Giant Tornado",
+          "action": "attack",
+          "animation": "attack_10",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1940,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "stun",
+              "duration": 3
+            }
+          ]
+        }
+      ],
+      "hash": "92f03d11f1922ccfb7808a76a52f0139c2ba9738"
+    },
+    "enemy561": {
+      "id": "enemy561",
+      "name": "Wanyudo",
+      "description": "Wanyudo's Head, Wanyudo's Right Hand, Wanyudo's Left Hand",
+      "swfName": "ene_561",
+      "clsName": "Ene_561",
+      "level": 95,
+      "level_lock": true,
+      "minLevel": 95,
+      "maxLevel": 95,
+      "randomBattle": false,
+      "gold": 450000,
+      "xp": 1100000,
+      "type": 2,
+      "material": "",
+      "development": 0,
+      "limb": 0,
+      "max_hp": [
+        {
+          "x": 400000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "max_cp": [
+        {
+          "x": 400000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "speed": [
+        {
+          "x": 215,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "fire": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "water": [
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      ],
+      "wind": [
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      ],
+      "earth": [
+        {
+          "x": 0,
+          "y": 0.8,
+          "z": 0
+        }
+      ],
+      "lightning": [
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": 0
+        }
+      ],
+      "skill": [
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Cursed Sound",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1250,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "dodge_reduction",
+              "duration": 3,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 3,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Kinjutsu: Mask of Hell Gate",
+          "action": "attack",
+          "animation": "attack_02",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1310,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "dismantle",
+              "duration": 3
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.99,
+          "priority": 2,
+          "cooldown": 7,
+          "target": "all",
+          "description": "Kinjutsu: Fire Mad Rush",
+          "action": "attack",
+          "animation": "attack_03",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1370,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_burn",
+              "duration": 4,
+              "amount": 8
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 1,
+          "cooldown": 10,
+          "target": "self",
+          "description": "Kinjutsu: Blue Ghost Flame",
+          "action": "special",
+          "animation": "attack_04",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "damage_bonus_n_purify",
+              "duration": 4,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Fire Jet",
+          "action": "attack",
+          "animation": "attack_09",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1490,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_cp_hp",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 3,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Fire Flying Fist",
+          "action": "attack",
+          "animation": "attack_10",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1550,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "stun",
+              "duration": 2
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 2,
+          "cooldown": 4,
+          "target": "all",
+          "description": "Hell Combos",
+          "action": "attack",
+          "animation": "attack_11",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1610,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 1,
+          "cooldown": 10,
+          "target": "self",
+          "description": "Kinjutsu: Purple Ghost Flame",
+          "action": "special",
+          "animation": "attack_12",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "damage_reduce_n_accurate",
+              "duration": 3,
+              "amount": 50
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Fire Hug",
+          "action": "attack",
+          "animation": "attack_05",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1730,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_cp_hp",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 3,
+          "cooldown": 4,
+          "target": "all",
+          "description": "Fire Wheels",
+          "action": "attack",
+          "animation": "attack_06",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1790,
+              "y": 0,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 2,
+          "cooldown": 8,
+          "target": "all",
+          "description": "Ghost Fire Spell",
+          "action": "attack",
+          "animation": "attack_07",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1850,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bundle",
+              "duration": 4
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 1,
+          "cooldown": 10,
+          "target": "self",
+          "description": "Kinjutsu: Green Ghost Flame",
+          "action": "special",
+          "animation": "attack_08",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "serene_mind_n_heal",
+              "duration": 3,
+              "amount": 10
+            }
+          ]
+        }
+      ],
+      "hash": "cf518089d1b5d457020d6eeb45ceed03ea43475a"
+    },
+    "enemy570": {
+      "id": "enemy570",
+      "name": "Gashadokuro",
+      "description": "Gashadokuro Head, Gashadokuro Right Hand, Gashadokuro Left Hand",
+      "swfName": "ene_570",
+      "clsName": "Ene_570",
+      "level": 100,
+      "level_lock": true,
+      "minLevel": 100,
+      "maxLevel": 100,
+      "randomBattle": false,
+      "gold": 500000,
+      "xp": 1500000,
+      "type": 2,
+      "material": "",
+      "development": 0,
+      "limb": 0,
+      "max_hp": [
+        {
+          "x": 500000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "max_cp": [
+        {
+          "x": 500000,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "speed": [
+        {
+          "x": 225,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "fire": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "water": [
+        {
+          "x": 0,
+          "y": 1.2,
+          "z": 0
+        }
+      ],
+      "wind": [
+        {
+          "x": 0,
+          "y": 0.9,
+          "z": 0
+        }
+      ],
+      "earth": [
+        {
+          "x": 0,
+          "y": 0.7,
+          "z": 0
+        }
+      ],
+      "lightning": [
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": 0
+        }
+      ],
+      "skill": [
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 0,
+          "target": "all",
+          "description": "I am very hungry attack",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1450,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 3,
+              "amount": 25
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 3,
+          "cooldown": 7,
+          "target": "all",
+          "description": "Rain of Teeth",
+          "action": "attack",
+          "animation": "attack_02",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1510,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_hp",
+              "duration": 3,
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.7,
+          "priority": 2,
+          "cooldown": 10,
+          "target": "self",
+          "description": "Power of Hungry Soul",
+          "action": "special",
+          "animation": "attack_03",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "critical_chance_bonus",
+              "duration": 4,
+              "amount": 20
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 1,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Eye of Gashadokuro",
+          "action": "attack",
+          "animation": "attack_04",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1630,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_cp",
+              "duration": 4,
+              "amount": 25
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Blade Attack",
+          "action": "attack",
+          "animation": "attack_09",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1690,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "clear_buff_no_random",
+              "duration": 3,
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 3,
+          "cooldown": 10,
+          "target": "all",
+          "description": "Soul of Blade",
+          "action": "attack",
+          "animation": "attack_10",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1750,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "ecstatic_sound",
+              "duration": 3,
+              "amount": 40
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.6,
+          "priority": 2,
+          "cooldown": 9,
+          "target": "self",
+          "description": "Hug from the Heaven",
+          "action": "special",
+          "animation": "attack_11",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "bunny_frenzy",
+              "duration": 3,
+              "amount": 70
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 1,
+          "cooldown": 12,
+          "target": "all",
+          "description": "Red Pool from Hell",
+          "action": "attack",
+          "animation": "attack_12",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1870,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn_cp_hp",
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Blade Attack",
+          "action": "attack",
+          "animation": "attack_05",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 1930,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "dismantle",
+              "duration": 3,
+              "amount": 40
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 2,
+          "cooldown": 10,
+          "target": "self",
+          "description": "Soul of Blade",
+          "action": "special",
+          "animation": "attack_06",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "damage_bonus",
+              "duration": 4,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.3,
+          "priority": 1,
+          "cooldown": 9,
+          "target": "self",
+          "description": "Call from the Heaven",
+          "action": "special",
+          "animation": "attack_07",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "dodge_bonus",
+              "duration": 3,
+              "amount": 55
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 3,
+          "cooldown": 7,
+          "target": "all",
+          "description": "I am very thirsty attack",
+          "action": "attack",
+          "animation": "attack_08",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 2110,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "effect": [
+            {
+              "type": "battle_internal_injury",
+              "duration": 3,
+              "amount": 3
+            }
+          ]
+        }
+      ],
+      "hash": "c5394222b6413d479c45b1b7f0cd61bda8f879f0"
+    },
+    "enemy1000": {
+      "id": "enemy1000",
+      "name": "Kyubi",
+      "description": "Kyubi's Head, Kyubi's Right Hand, Kyubi's Left Hand",
+      "swfName": "ene_1000",
+      "clsName": "Ene_1000",
+      "level": 100,
+      "level_lock": false,
+      "minLevel": 100,
+      "maxLevel": 500,
+      "randomBattle": false,
+      "gold": 0,
+      "xp": 0,
+      "type": 1,
+      "material": "",
+      "development": 0,
+      "limb": 3,
+      "max_hp": [
+        {
+          "x": 300,
+          "y": 15,
+          "z": 1.5
+        },
+        {
+          "x": 300,
+          "y": 9.5,
+          "z": 1.5
+        },
+        {
+          "x": 300,
+          "y": 9.5,
+          "z": 1.5
+        }
+      ],
+      "max_cp": [
+        {
+          "x": 300,
+          "y": 15,
+          "z": 1.5
+        },
+        {
+          "x": 300,
+          "y": 9.5,
+          "z": 1.5
+        },
+        {
+          "x": 300,
+          "y": 9.5,
+          "z": 1.5
+        }
+      ],
+      "speed": [
+        {
+          "x": 10,
+          "y": 1,
+          "z": 0
+        }
+      ],
+      "fire": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "water": [
+        {
+          "x": 0,
+          "y": 0.9,
+          "z": 0
+        }
+      ],
+      "wind": [
+        {
+          "x": 0,
+          "y": 0.4,
+          "z": 0
+        }
+      ],
+      "earth": [
+        {
+          "x": 0,
+          "y": 0.4,
+          "z": 0
+        }
+      ],
+      "lightning": [
+        {
+          "x": 0,
+          "y": 0.15,
+          "z": 0
+        }
+      ],
+      "skill": [
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 0,
+          "target": "all",
+          "description": "Intimidating Christian Cross",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 10,
+              "y": 0.08,
+              "z": 1.5
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 2,
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 5,
+          "target": "all",
+          "description": "Back Pain",
+          "action": "attack",
+          "animation": "attack_02",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 10,
+              "y": 0.12,
+              "z": 1.5
+            }
+          ],
+          "effect": [
+            {
+              "type": "clear_buff_no_random"
+            }
+          ]
+        },
+        {
+          "lock": true,
+          "hp_limit": 0.8,
+          "priority": 3,
+          "cooldown": 7,
+          "target": "all",
+          "description": "Bye Bye",
+          "action": "attack",
+          "animation": "attack_03",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 10,
+              "y": 0.11,
+              "z": 1.5
+            }
+          ],
+          "effect": [
+            {
+              "type": "pet_burn",
+              "duration": 3,
+              "amount": 10
+            }
+          ]
+        }
+      ],
+      "hash": "ad65f5a15a7a964ca2f14e3de7da3d423a0b0878"
+    },
+    "enemy562": {
+      "id": "enemy562",
+      "name": "Turkey Tengu",
+      "description": "A greedy crow tengu who stole the harvest offerings of the maple shrine.",
+      "swfName": "ene_562",
+      "clsName": "Ene_562",
+      "level": 80,
+      "level_lock": false,
+      "minLevel": 1,
+      "maxLevel": 500,
+      "randomBattle": false,
+      "gold": 500000,
+      "xp": 1500000,
+      "type": 2,
+      "material": "",
+      "development": 0,
+      "limb": 0,
+      "max_hp": [
+        {
+          "x": 35000,
+          "y": 0.05,
+          "z": 1.4
+        }
+      ],
+      "max_cp": [
+        {
+          "x": 15000,
+          "y": 0.05,
+          "z": 1.4
+        }
+      ],
+      "speed": [
+        {
+          "x": 45,
+          "y": 0.02,
+          "z": 1.1
+        }
+      ],
+      "fire": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "water": [
+        {
+          "x": 0,
+          "y": 0.3,
+          "z": 0
+        }
+      ],
+      "wind": [
+        {
+          "x": 0,
+          "y": 0.5,
+          "z": 0
+        }
+      ],
+      "earth": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "lightning": [
+        {
+          "x": 0,
+          "y": 0.2,
+          "z": 0
+        }
+      ],
+      "skill": [
+        {
+          "lock": false,
+          "priority": 7,
+          "cooldown": 0,
+          "target": "",
+          "description": "Tengu Blade Strike",
+          "action": "attack",
+          "animation": "attack_01",
+          "posType": "melee1",
+          "damage": [
+            {
+              "x": 35,
+              "y": 0.04,
+              "z": 1.4
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 6,
+          "cooldown": 2,
+          "target": "",
+          "description": "Maple Gale Slash",
+          "action": "attack",
+          "animation": "attack_02",
+          "posType": "melee1",
+          "damage": [
+            {
+              "x": 45,
+              "y": 0.05,
+              "z": 1.4
+            }
+          ],
+          "effect": [
+            {
+              "type": "bleeding",
+              "duration": 2,
+              "amount": 15,
+              "chance": 80
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 5,
+          "cooldown": 3,
+          "target": "",
+          "description": "Crimson Feather Slash",
+          "action": "attack",
+          "animation": "attack_03",
+          "posType": "melee1",
+          "damage": [
+            {
+              "x": 55,
+              "y": 0.05,
+              "z": 1.4
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn",
+              "duration": 2,
+              "amount": 6,
+              "chance": 80
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 4,
+          "cooldown": 3,
+          "target": "",
+          "description": "Crow Tengu Rush",
+          "action": "attack",
+          "animation": "attack_04",
+          "posType": "melee1",
+          "damage": [
+            {
+              "x": 60,
+              "y": 0.05,
+              "z": 1.4
+            }
+          ],
+          "effect": [
+            {
+              "type": "stun",
+              "duration": 1,
+              "amount": 0,
+              "chance": 60
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 3,
+          "cooldown": 4,
+          "target": "",
+          "description": "Autumn Blade Flurry",
+          "action": "attack",
+          "animation": "attack_05",
+          "posType": "melee1",
+          "damage": [
+            {
+              "x": 65,
+              "y": 0.05,
+              "z": 1.4
+            }
+          ],
+          "effect": [
+            {
+              "type": "internal_injury",
+              "duration": 2,
+              "amount": 0,
+              "chance": 75
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 2,
+          "cooldown": 5,
+          "target": "all",
+          "description": "Tengu Hurricane",
+          "action": "attack",
+          "animation": "attack_06",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 70,
+              "y": 0.05,
+              "z": 1.4
+            }
+          ],
+          "effect": [
+            {
+              "type": "blind",
+              "duration": 2,
+              "amount": 25,
+              "chance": 75
+            }
+          ]
+        },
+        {
+          "lock": false,
+          "priority": 1,
+          "cooldown": 6,
+          "target": "all",
+          "description": "Shrine Harvest Wrath",
+          "action": "attack",
+          "animation": "attack_07",
+          "posType": "range2",
+          "damage": [
+            {
+              "x": 80,
+              "y": 0.06,
+              "z": 1.4
+            }
+          ],
+          "effect": [
+            {
+              "type": "burn",
+              "duration": 3,
+              "amount": 8,
+              "chance": 85
+            }
+          ]
+        }
+      ],
+      "hash": "c94c55e67869fbe28efb37efbe2be63f9bcc300c"
+    }
+  },
+  "BODY_SET_BOY": {
+    "set1": {
+      "id": "set1",
+      "name": "Newbie Costume Male",
+      "gold": 0,
+      "crystal": 0,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "type": 0,
+      "rarity": 1,
+      "swfName": "set_01_0",
+      "description": "Newbie Costume",
+      "level": 1,
+      "premium": false,
+      "vendor": false,
+      "expiry_day": 0,
+      "sellable": true,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "",
+      "hash": "3453da853078361da0c0772f7b55d71969cf2b61"
+    },
+    "set9001": {
+      "id": "set9001",
+      "name": "Crimson Cloud Samurai Armor | set_9001 [SW]",
+      "gold": 120000,
+      "crystal": 0,
+      "prestige": 0,
+      "pvp_point": 0,
+      "merit": 0,
+      "type": 0,
+      "rarity": 5,
+      "swfName": "set_9001_0",
+      "description": "Layered crimson samurai plate armor adorned with white cloud crests across the chest and waist.",
+      "level": 60,
+      "premium": false,
+      "vendor": true,
+      "expiry_day": 0,
+      "sellable": true,
+      "forge_material": {
+        "material": ""
+      },
+      "forge_base": 0,
+      "forge_group_id": 0,
+      "development": 0,
+      "relate_set": "",
+      "hash": "808fdba874988b489c34aad18ce5963c8c9bccdd",
+      "token": 350
+    }
+  }
+}
